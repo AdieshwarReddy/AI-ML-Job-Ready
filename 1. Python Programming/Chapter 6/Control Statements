@@ -1,23 +1,33 @@
-Chapter 5: Input and Output
+Chapter 6: Control Statements.
 
-Output statements
+Control Statements
 
-The print() Statement
+The if Statement
 
-The print("string") Statement
+A Word on Indentation
 
-The print(variables list) Statement
+The if ... else Statement
 
-The print(object) Statement
+The if ... elif... else Statement
 
-The print("string", variables list) Statement
+The while Loop
 
-The print(formatted string) Statement
+The for Loop
 
-Input Statements.
+Infinite Loops.
 
-Command Line Arguments.
+Nested Loops
 
-Parsing Command Line Arguments
+The else Suite
+
+The break Statement
+
+The continue Statement
+
+The pass Statement
+
+The assert Statement
+
+The return Statement
 
 Points to Remember.
