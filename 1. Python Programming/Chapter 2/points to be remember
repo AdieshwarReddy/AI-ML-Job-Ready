@@ -1,0 +1,28 @@
+Python is free software and can be downloaded freely from the python.org website.
+
+It is also possible to see the source code of Python developed by Python development team and modify and use it as per our requirements in our projects.
+
+In python.org, once we click on the Downloads tab, we can see all the available versions. We can select any version of Python and download it depending upon our operating system.
+
+We should select Python 32-bit version or 64-bit version depending whether our operating system is 32-bit or 64-bit.
+
+We should install Python 3.6.4 version along with the packages like numpy, pandas, xlrd and matplotlib.
+
+numpy is a package used to handle multidimensional arrays in Python.
+
+pandas is a package that is useful to analyze the data.
+
+xlrd is a package that is useful to extract data from Excel spreadsheet files.
+
+
+Qmatplotlib is a package useful to represent data in the form of graphs and diagrams
+
+UNIX or LINUX users should download UNIX/LINUX version of Python and install it on their systems. Similarly, Macintosh or OS/2 operating system users can also find suitable variations of Python that can be downloaded.
+
+a Python programs can be executed in three ways from Python command line, from Python IDLE window and from the system prompt.
+
+A Python program should be saved with the file extension py
+
+One can go to the help mode by using the help() command at the Python prom (>>>). By simply pressing Enter button at the help prompt, one can come out of the help mode.
+
+In IDLE, Help → Python Docs option provides comprehensive information on all the features available in Python.
