@@ -1,0 +1,39 @@
+Points to Remember
+
+An operator is a symbol that performs an operation.
+
+An operator acts on variables which are called operands.
+
+It is possible to use Python interpreter as a calculator.
+
+Arithmetic operators perform addition, subtraction, multiplication, division, floor division, modulus, and exponentiation operations.
+
+Assignment operators are useful to assign a value to the left side variable.
+
+Unary minus operator is useful to negate a value.
+
+Relational operators are useful to compare two quantities. They are used to create simple conditions which may evaluate to True or False.
+
+Logical operators are useful to create compound conditions. A compound condition is a combination of more than one simple condition.
+
+Boolean operators act on 'bool' type literals. They give again 'bool' type result.
+
+Bitwise operators act on individual bits (1 and 0) of the numbers.
+
+Membership operators in' and 'not in' are useful to test whether an element is present in a sequence or not.
+
+Identity operators is' and 'is not' compare the memory locations of the objects. They internally compare the identification numbers of the objects.
+
+To know the identification number of an object, we can use the id() function.
+
+A module is a file that contains a group of useful objects like functions, classes or variables.
+
+The 'math' module in Python contains several functions which are useful to perform various mathematical calculations.
+
+To import a module into a Python program, we can use 3 different ways:
+
+import modulename (Ex: import math)
+
+import modulename as anothername (Ex: import math as m)
+
+from modulename import object1, object2, factorial) (Ex: from math import sqrt,factorial)
