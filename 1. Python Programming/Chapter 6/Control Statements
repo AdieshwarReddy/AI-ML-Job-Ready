@@ -1,0 +1,23 @@
+Chapter 5: Input and Output
+
+Output statements
+
+The print() Statement
+
+The print("string") Statement
+
+The print(variables list) Statement
+
+The print(object) Statement
+
+The print("string", variables list) Statement
+
+The print(formatted string) Statement
+
+Input Statements.
+
+Command Line Arguments.
+
+Parsing Command Line Arguments
+
+Points to Remember.
