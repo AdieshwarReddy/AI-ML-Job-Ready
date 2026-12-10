@@ -1,0 +1,59 @@
+Chapter 4: Operators in Python
+
+...
+
+Operator
+
+Arithmetic Operators
+
+Using Python Interpreter as Calculator.
+
+Assignment Operators
+
+Unary Minus Operator
+
+Relational Operators
+
+Logical Operators.
+
+Boolean Operators
+
+Bitwise Operators
+
+Bitwise Complement Operator (~).
+
+Bitwise AND Operator (&)
+
+Bitwise OR Operator (|)
+
+Bitwise XOR Operator (^)
+
+Bitwise Left Shift Operator (<<)
+
+Bitwise Right Shift Operator
+
+(>>).
+
+Membership Operators
+
+The in Operator
+
+The not in Operator
+
+Identity Operators.
+
+The is Operator
+
+The is not Operator
+
+Operator Precedence and Associativity
+
+Mathematical Functions
+
+Using IDLE Window
+
+Using Command Line Window.
+
+Executing at System Prompt
+
+Points to Remember
