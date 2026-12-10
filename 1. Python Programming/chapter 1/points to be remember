@@ -1,0 +1,42 @@
+Points to Remember
+
+Python was developed by Guido Van Rossum in the year 1991.
+
+Python is a high level programming language that contains features of functional programming language like C and object oriented programming language like Java.
+
+In object oriented terminology, an object represents a physical entity that contains behavior. The behavior of an object is represented by attributes (or properties) and actions. The attributes are represented by variables and actions are performed by functions or methods.
+
+In object oriented terminology, a class is an abstract idea which represents common behavior of several objects. Class represents behavior and does not exist physically.
+
+
+Behavior is represented by attributes (variables) and actions (functional So, a class also contains variables and functions
+
+A group of objects having same behavior comes under the same class
+
+The standard Python compiler is written in C language and hence called CPython.
+
+There are other flavors of Python, namely Jython, IronPython and PyPy
+
+A Python program contains source code that is first compiled by Python compiler to produce byte code. This byte code is given to Python Virtual Machine (PVM), which converts the byte code to machine code so that the processor will execute it and display the results.
+
+Python's byte code is a set of instructions created by the Python development team to represent all type of operations. Each byte code occupies 1 byte of memory and hence the name byte code
+
+Python Virtual Machine (PVM) is the software containing an interpreter that converts the byte code into machine code depending on the operating system and hardware of the computer system where the Python program runs.
+
+The standard PVM contains only an interpreter and hence Python is called an interpreted language
+
+PVM is most often called Python interpreter.
+
+The PVM of PyPy contains a compiler in addition to the interpreter. This compiler is called Just In Time (JIT) compiler which is useful to speed up the execution of the Python program.
+
+The programmer need not allocate or deallocate memory in Python. It is the duty of the PVM to allocate or deallocate memory for Python programs.
+
+Memory manager is a module (or sub program) in PVM which will allocate memory for objects. Garbage collector is another module in PVM that will deallocate (or free memory for the unused objects.
+
+The programmer need not call the garbage collector. It will execute automatically when the Python program is running in memory. In addition, the programmer can also call the garbage collector whenever needed.
+
+The files that contain Python programs along with Python compiler and libraries that can be executed directly are called frozen binaries.
+
+The 'py compile' module converts a Python source file into a pyc file that contains byte code instructions. Generally, the pyc files are provided to the end user
+
+When the Python source file is given, the 'dis' module displays the equivalent byte code instructions in human readable format.
