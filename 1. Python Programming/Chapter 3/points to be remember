@@ -1,0 +1,47 @@
+Points to Remember
+
+Π A variable represents a memory location where some data can be stored.
+
+Π Python has only single line comments starting with a hash symbol (#).
+
+Π
+
+Triple single quotes (") or triple doubles quotes (""") can be used to create multi line comments.
+
+Docstrings are the strings written inside triple single quotes or triple double quotes and as first statements in a function, class or a method. These docstrings are useful to create API documentation file that contains the description of all features of a program or software.
+
+A datatype represents the type of data stored into a variable. The data stored into the variable is called literal.
+
+There are four built-in datatypes in Python. They are numeric types, sequences, sets and mappings.
+
+A binary literal is represented using Ob or OB in the beginning of a number
+
+An octal literal is represented using 00 or 00 in the beginning of a number.
+
+If a number starts with Ox or OX, then it is considered as a hexadecimal number
+
+The bool datatype represents either True or False. True is represented by 1 and False is represented by 0.
+
+A string literal can be enclosed in single quotes or double quotes. When a string spans more than single line, then we need to enclose it inside triple single quotes () or triple double quotes ("").
+
+A list is a dynamically growing array that can store different types of elements. Lists are written using square brackets ||
+
+A tuple is similar to a list but its elements cannot be modified. A tuple uses parentheses () to enclose its elements.
+
+The 'range' datatype represents sequence of numbers and is generally used to repeat a for loop.
+
+A set is an unordered collection of elements. A set uses curly braces () to enclose its elements.
+
+A frozenset is similar to a set but its elements cannot be modified.
+
+A 'dict' datatype represents a group of elements written in the form of several key-value pairs such that when the key is given, its corresponding value can be obtained.
+
+We can use the type() function to determine the datatype of a variable.
+
+Python does not have a datatype to represent single character.
+
+A constant represents a fixed value that cannot be changed. Defining constants is not possible in Python.
+
+An identifier is a name that is given to a variable, function, class, etc.
+
+The rules related to writing names for packages, modules, classes, functions, variables, etc., are called naming conventions.
