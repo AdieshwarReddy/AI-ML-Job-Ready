@@ -1,0 +1,18 @@
+
+6 .Machine Learning
+Core
+0/13
+
+[ ] Supervised and unsupervised learning
+[ ] Linear and logistic regression
+[ ] KNN and Naive Bayes
+[ ] Decision trees and random forests
+[ ] SVM
+[ ] Boosting and XGBoost
+[ ] Clustering
+[ ] PCA and dimensionality reduction
+[ ] Anomaly detection
+[ ] Regularization and bias-variance trade-off
+[ ] Cross-validation and hyperparameter tuning
+[ ] Evaluation metrics and data leakage
+[ ] Scikit-learn pipelines
