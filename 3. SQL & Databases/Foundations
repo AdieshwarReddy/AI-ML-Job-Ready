@@ -1,1 +1,13 @@
 
+3. SQL & Databases
+Foundation
+0/8
+
+[ ] SELECT, WHERE and ORDER BY
+[ ] Aggregate functions, GROUP BY and HAVING
+[ ] Joins and subqueries
+[ ] CTEs and window functions
+[ ] Database design and normalization
+[ ] ACID properties and transactions
+[ ] Indexes and query optimization
+[ ] SQL vs NoSQL
