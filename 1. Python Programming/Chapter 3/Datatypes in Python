@@ -1,0 +1,69 @@
+Chapter 3: Datatypes in Python
+
+Comments in Python
+
+Single line comments
+
+Multi line comments.
+
+Docstrings
+
+How Python Sees Variables
+
+Datatypes in Python
+
+Built-in datatypes
+
+The None Type
+
+Numeric Types
+
+Representing Binary, Octal and Hexadecimal Numbers
+
+Converting the Datatypes Explicitly
+
+bool Datatype
+
+Sequences in Python.
+
+str Datatype.
+
+bytes Datatype
+
+bytearray Datatype.
+
+list Datatype
+
+tuple Datatype
+
+range Datatype.
+
+Sets.
+
+set Datatype.
+
+frozenset Datatype
+
+Mapping Types.
+
+Literals in Python
+
+Numeric Literals
+
+Boolean Literals
+
+String Literals
+
+Determining the Datatype of a Variable
+
+What about Characters.
+
+User-defined Datatypes.
+
+Constants in Python
+
+Identifiers and Reserved words.
+
+Naming Conventions in Python
+
+Points to Remember.
