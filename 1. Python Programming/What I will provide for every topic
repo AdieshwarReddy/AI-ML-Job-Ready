@@ -1,38 +1,55 @@
-Component	              What you will receive
 
-Relevance   	         Why the topic matters for AI/ML and software engineering jobs
-Prerequisites	         What you need to know before learning it
-Learning scope	       Exactly what to study and what to skip
-Conceptual understanding	From fundamentals to required depth
-Technical notes	      Structured, revision-friendly explanations
-Syntax           	Syntax, rules and working examples
-Internal working	   How the concept works behind the scenes, where relevant
-Practical coding	    Beginner to advanced exercises
-DSA applications	     Relevant problems and patterns
-AI/ML applications	 Where the concept is used in real AI systems
-Common mistakes	     Errors, debugging and edge cases
-Interview preparation	Conceptual, output-based and coding questions
-Resources	Relevant   documentation, textbook sections and practice links
-Assessment	         Independent coding and recall tests
-Completion criteria  When to stop studying and move forward
-Original course notes	Material you can later develop into your own teaching content
-
-
- . Our learning method
-
-Understand
+| Component | What I Will Provide | What You Must Do |
+| :--- | :--- | :--- |
+| **Career relevance** | Importance for AI/ML and software engineering | Understand why you are learning it |
+| **Prerequisites** | Required foundational knowledge | Demonstrate prerequisite understanding |
+| **Learning scope** | Complete topic checklist and priorities | Follow the relevant scope |
+| **Conceptual understanding** | Fundamentals to job-relevant depth | Understand rather than memorize |
+| **Technical notes** | Structured, revision-friendly notes | Recall and explain in your own words |
+| **Syntax** | Rules and working examples | Write syntax independently |
+| **Internal working** | Behind-the-scenes mechanisms | Understand how and why it works |
+| **Practical coding** | Beginner to advanced exercises | Attempt independently |
+| **DSA applications** | Relevant problems and patterns | Solve and analyze complexity |
+| **AI/ML applications** | Real-world use cases | Understand practical relevance |
+| **Software engineering** | Engineering use cases | Apply concepts in programs |
+| **Common mistakes** | Errors, debugging and edge cases | Debug and maintain a mistake log |
+| **Interview preparation** | Theory, output and coding questions | Answer without assistance |
+| **Resources** | Textbooks, documentation and practice links | Use selected resources |
+| **Assessment** | Competency tests | Demonstrate independent ability |
+| **Completion criteria** | Measurable passing requirements | Pass before advancing |
+| **Original course notes** | Original educational material | Understand and practise teaching it |
+| **Revision** | Spaced recall questions | Retain previously learned concepts |
 
 
-Implement independently
 
 
-Practise problems
+## Our Learning Cycle
 
+1. **Topic scope & prerequisites** — Know exactly what you need to learn.
+2. **Diagnostic assessment** — Identify what you already know.
+3. **Understand** — Concepts, syntax, and internal working.
+4. **Implement independently** — Write code without copying.
+5. **Practise problems** — Beginner → intermediate → advanced.
+6. **Apply** — DSA, AI/ML, and software engineering.
+7. **Interview preparation** — Theory, output prediction, and coding.
+8. **Competency test** — Closed-book independent assessment.
+9. **Revision & original notes** — Retain knowledge and prepare teaching material.
+10. **Move to the next topic** — Advance based on demonstrated competence.
 
-Prepare interview questions
+---
 
+##  What You Should Do for Every Topic
 
-Pass competency test
+Use this standard execution checklist to track your progress (`0/10` completed):
 
+- [ ] **Review:** Understand relevance and prerequisites.
+- [ ] **Recall:** Write down what you already know without references.
+- [ ] **Study:** Learn only the necessary concepts and knowledge gaps.
+- [ ] **Implement:** Reproduce examples without looking at the solution.
+- [ ] **Practise:** Solve exercises independently.
+- [ ] **Debug:** Identify errors and test edge cases.
+- [ ] **Apply:** Understand practical and interview applications.
+- [ ] **Explain:** Teach the concept aloud in your own words.
+- [ ] **Assessment:** Pass the independent competency test.
+- [ ] **Document:** Save code, mistakes, and original revision notes.
 
-Move to the next topic
