@@ -12,3 +12,4337 @@ Foundation
 [ ] Modules, packages and virtual environments
 [ ] Iterators, generators and decorators
 [ ] Debugging, testing and clean code
+
+
+variables
+
+
+Module 1 — Variables and Identifiers
+Lesson 1.1 — What is a variable?
+1. Intuition
+Imagine you want to store a student's name, age and marks in a Python program.
+
+Instead of repeatedly writing the actual values, you give them meaningful names.
+student_name = "Adhi"age = 21marks = 85.5
+
+
+
+Here:
+- student_name refers to "Adhi".
+- age refers to 21.
+- marks refers to 85.5.
+These names allow us to access and use the corresponding objects later.
+print(student_name)print(age)print(marks)
+
+
+
+Output:
+Adhi
+21
+85.5
+
+
+2. Technical definition
+A variable in Python is a name that is bound to an object.
+
+A common beginner explanation is that a variable is a container that stores data. That analogy is useful initially, but Python's reference-based model is more accurate.
+age = 21
+
+The name is age. The object has the value 21 and the type int.
+
+Remember this distinction because it becomes extremely important when working with lists, dictionaries, functions and classes.
+
+3. Syntax of a variable
+variable_name = expression
+
+
+
+For example:
+salary = 25000name = "Krishna"height = 175.5is_employed = False
+
+
+
+The = symbol is called the assignment operator.
+
+Python evaluates the right-hand expression and binds the left-hand name to the resulting object.
+result = 10 + 20
+
+
+
+Evaluate expression: 10 + 20
+
+Obtain integer object with value 30
+
+Bind the name result to that object
+
+
+4. Declaration and initialization
+In languages such as Java, variables commonly have explicit type declarations.
+
+Java:
+int age = 21;
+
+
+Python:
+age = 21
+
+
+
+Python does not require you to declare the variable's type before assigning a value.
+
+However, you cannot normally use a name before it has been defined.
+print(marks)
+
+
+
+If marks has not been defined, Python raises:
+NameError: name 'marks' is not defined
+
+
+We can also explicitly use None to represent the absence of a value.
+marks = None
+
+
+
+This is a valid assignment. None is a Python object, not an undefined variable.
+
+5. Variable reassignment
+A variable can be rebound to a different object.
+x = 10x = 20x = 30print(x)
+
+
+
+Output:
+30
+
+
+The name x first refers to 10, then 20, and finally 30.
+Interactive — variable reassignment
+　
+x = 10
+
+
+
+x = 20
+
+　
+x = 30
+
+Reassignment changes which object the name refers to. It does not necessarily modify the original object.
+
+6. Variables referencing other variables' objects
+Consider:
+a = 10b = aa = 50print(a)print(b)
+
+
+
+Output:
+50
+10
+
+
+Why?
+
+When we execute b = a, Python binds b to the object that a currently refers to. It does not create a permanent connection between the two names.
+
+Later, when we study mutable objects, you will understand why modifying a shared list can produce different behaviour.
+
+7. Dynamic typing
+Python is a dynamically typed language.
+x = 100print(type(x))x = "Hello"print(type(x))x = 3.14print(type(x))
+
+
+
+Output:
+<class 'int'>
+<class 'str'>
+<class 'float'>
+
+
+Python allows the same name to refer to objects of different types during execution.
+
+Technically, the objects have types; the variable name does not have a permanently fixed runtime type.
+
+However, just because Python allows you to change the kind of object a variable refers to does not mean that doing so is always good programming practice.
+salary = 25000salary = "Microsoft"
+
+
+
+This is syntactically valid but semantically confusing.
+
+Professional code should use meaningful and consistent variable names.
+8. Strong typing
+Python is also commonly described as strongly typed.
+
+Consider:
+a = 10b = "20"print(a + b)
+
+
+
+Python raises a TypeError because addition between an integer and a string is not defined in this way.
+
+You must perform an appropriate conversion.
+print(a + int(b))
+
+
+
+Output:
+30
+
+
+Dynamic typing	Strong typing
+Types are determined and checked during execution as needed	Incompatible operations are not arbitrarily permitted
+Names can refer to objects of different types	Appropriate conversions are required for incompatible types
+x = 10 followed by x = "Hi" is valid	10 + "Hi" raises an error
+
+Dynamic typing does not mean Python has no data types.
+
+9. Assignment vs equality
+This distinction is fundamental.
+Symbol	Meaning	Example
+=	Assignment	x = 10
+==	Equality comparison	x == 10
+
+x = 10print(x == 10)print(x == 20)
+
+
+
+Output:
+True
+False
+
+
+The assignment operator binds a name to an object. The equality operator checks whether values are considered equal.
+
+We will explore this further in the operators module.
+
+5. Practical applications
+DSA — Managing algorithm state
+numbers = [10, 20, 30, 40]count = 0total = 0for number in numbers:    count = count + 1    total = total + numberprint(count)print(total)
+
+
+
+Output:
+4
+100
+
+
+Here, variables allow an algorithm to maintain information as it processes elements.
+
+Time complexity: \(O(n)\)
+
+Auxiliary space complexity: \(O(1)\), under the usual fixed-size numeric value assumption.
+Software engineering — Application state
+username = "adhi"failed_attempts = 0is_authenticated = Falsemaximum_attempts = 3
+
+
+
+Such variables can represent user information, authentication status and application configuration.
+Machine learning — Model configuration
+learning_rate = 0.01epochs = 100batch_size = 32model_name = "Linear Regression"
+
+
+
+These variables represent configuration values that may control model training or identify a model.
+
+We will learn their exact ML significance later.
+
+6. Common mistakes
+Mistake	Result
+Using a variable before defining it	NameError
+Incorrect capitalization	May produce NameError or refer to a different variable
+Combining incompatible data types	TypeError
+Confusing = with ==	Syntax or logical errors
+Using meaningless names	Poor readability
+Assuming b = a permanently connects two variables	Incorrect reasoning
+Overwriting built-in names such as sum or list	Unexpected errors when using built-ins
+
+For example:
+sum = 100print(sum([10, 20, 30]))
+
+
+
+This raises an error because the name sum now refers to an integer rather than Python's built-in sum() function in the current namespace.
+
+7. Notebook-ready revision notes
+Topic: Python Variables
+- A variable is a name bound to an object.
+- Assignment evaluates the right-hand expression and binds the left-hand name.
+- Python does not require an explicit type declaration before assignment.
+- Python is dynamically and strongly typed.
+- Objects have types, identities and values.
+- Reassignment changes a name's binding.
+- Multiple names can refer to the same object.
+- type() returns the type of an object.
+- Using an undefined name raises NameError.
+- Incompatible operations can raise TypeError.
+- = performs assignment, whereas == performs equality comparison.
+- Meaningful names improve code readability and maintainability.
+Key interview sentence: Python variables are names bound to objects rather than containers with permanently declared types.
+
+8. Independent practice
+Do not use AI-generated solutions. Attempt these exercises yourself.
+Beginner level
+No.	Exercise
+1	Create variables for your name, age, college, branch and graduation year. Print them.
+2	Store your marks in three subjects and calculate their total and average.
+3	Create variables for a rectangle's length and breadth. Calculate its area and perimeter.
+4	Assign an integer, string, float and Boolean to four variables. Print their types.
+5	Assign three different types of objects to the same variable sequentially. Print its type after each assignment.
+
+Intermediate level
+No.	Exercise
+6	Swap the values of two variables using a third variable.
+7	Swap two variables without using a third named variable.
+8	Convert a temperature from Celsius to Fahrenheit.
+9	Calculate the final product price after a percentage discount and GST.
+10	Convert a given number of seconds into hours, minutes and seconds.
+
+Applied level
+No.	Exercise
+11	Calculate the simple interest and final amount on a loan.
+12	Calculate the monthly savings of a person from income and expenses.
+13	Calculate the Euclidean distance between two points.
+14	Calculate a simple linear regression prediction using \(y=mx+c\).
+15	Calculate the squared error between an actual value and a predicted value.
+
+We will attempt exercises requiring unfamiliar operators after learning the relevant syntax.
+
+Interview and output-based assessment
+Predict the output without running the code first.
+Closed-book output test
+6 questions — solutions intentionally withheldQuestion 1
+x = 10
+y = x
+x = 30
+print(x, y)
+
+What is the output?
+
+
+
+Question 2
+a = 5
+b = a + 5
+a = 20
+print(a, b)
+
+What is the output?
+
+
+
+Question 3
+x = 10
+x = "Python"
+print(type(x))
+
+What type is printed?
+
+
+
+Question 4
+a = "10"
+b = 20
+print(a + b)
+
+What happens when this program executes?
+
+
+
+Question 5
+a = 10
+A = 20
+print(a, A)
+
+What is the output?
+
+
+
+Question 6
+x = x + 1
+print(x)
+
+Assuming x has not been defined, what happens?
+
+
+Submit answers for evaluation
+
+
+
+
+Lesson 1.2 — Identifiers, Keywords & Naming Conventions
+1. Learning scope
+Subtopic	Priority
+Identifiers	DO NOW
+Identifier naming rules	DO NOW
+Reserved keywords	DO NOW
+Soft keywords	DO NOW
+Case sensitivity	DO NOW
+Naming conventions	DO NOW
+Built-in name shadowing	DO NOW
+Unicode identifiers	OPTIONAL
+Special underscore naming	DO LATER — OOP
+
+2. What is an identifier?
+An identifier is a name used to identify a variable, function, class, module or another named entity in Python.
+student_name = "Adhi"age = 21
+
+
+
+Here, student_name and age are identifiers.
+Classification of identifiers
+Python Identifiers
+│
+├── Variable names
+│   └── student_name
+│
+├── Function names
+│   └── calculate_total
+│
+├── Class names
+│   └── Student
+│
+├── Module names
+│   └── mathematics
+│
+└── Constant names
+    └── MAX_LIMIT
+
+
+3. Rules for naming identifiers
+For ordinary ASCII identifiers, Python allows:
+- Uppercase letters: A-Z
+- Lowercase letters: a-z
+- Digits: 0-9
+- Underscore: _
+An identifier cannot start with a digit, contain spaces or ordinary special symbols, or be a reserved keyword.
+
+Python also supports certain Unicode characters, but English identifiers are preferable for our professional coding practice.
+Identifier
+    │
+    ├── First character
+    │   ├── Letter
+    │   └── Underscore
+    │
+    └── Remaining characters
+        ├── Letters
+        ├── Digits
+        └── Underscores
+
+Restrictions:
+    - No spaces
+    - No reserved keywords
+    - No ordinary special symbols
+    - Case-sensitive
+
+
+Valid and invalid identifiers
+Identifier	Valid?	Reason
+name	Yes	Letters
+_name	Yes	Underscore permitted
+student1	Yes	Digit after a letter
+first_name	Yes	Underscore permitted
+MAX_VALUE	Yes	Uppercase permitted
+1student	No	Starts with a digit
+first name	No	Contains a space
+student-name	No	Contains a hyphen
+price@	No	Contains a special symbol
+class	No	Reserved keyword
+
+4. Case sensitivity
+Python is a case-sensitive programming language.
+name = "Adhi"Name = "Krishna"NAME = "Arjuna"print(name)print(Name)print(NAME)
+
+
+
+Output:
+Adhi
+Krishna
+Arjuna
+
+
+Reference diagram
+Variable names                Objects
+
+name  --------------------->  "Adhi"
+
+Name  --------------------->  "Krishna"
+
+NAME  --------------------->  "Arjuna"
+
+
+All three identifiers are different.
+5. Keywords in Python
+Keywords are reserved words that have predefined grammatical meanings in Python.
+
+They cannot be used as ordinary identifiers.
+
+For example:
+if = 10
+
+
+
+Output:
+SyntaxError: invalid syntax
+
+
+Python's traditional reserved keywords
+False       None        True
+and         as          assert
+async       await       break
+class       continue    def
+del         elif        else
+except      finally     for
+from        global      if
+import      in          is
+lambda      nonlocal    not
+or          pass        raise
+return      try         while
+with        yield
+
+
+Rather than memorizing the number of keywords, retrieve the exact list supported by your installed Python version.
+import keywordprint(keyword.kwlist)print(len(keyword.kwlist))
+
+
+
+To check whether a word is a keyword:
+import keywordprint(keyword.iskeyword("if"))print(keyword.iskeyword("student"))
+
+
+
+Output:
+True
+False
+
+
+6. Soft keywords
+Soft keywords have special meaning only in specific grammatical contexts.
+
+Examples in Python 3.12 and later include:
+match
+case
+_
+type
+
+
+Unlike reserved keywords, they can be used as identifiers outside their special contexts.
+match = 100case = 200print(match)print(case)
+
+
+
+Output:
+100
+200
+
+
+You can inspect your installed Python version's soft keywords using:
+import keywordprint(keyword.softkwlist)
+
+
+
+7. Professional naming conventions
+Python developers generally follow PEP 8, the Python style guide.
+Convention	Usage	Example
+snake_case	Variables and functions	student_name
+PascalCase	Classes	StudentDetails
+UPPER_CASE	Constants	MAX_ATTEMPTS
+lowercase	Short module names	math
+_leading_underscore	Non-public members by convention	_balance
+camelCase	Not preferred for ordinary Python variables	studentName
+
+Python Naming Conventions
+│
+├── Variables
+│   └── student_marks
+│
+├── Functions
+│   └── calculate_average()
+│
+├── Classes
+│   └── StudentDetails
+│
+├── Constants
+│   └── MAX_MARKS
+│
+└── Modules
+    └── student_utils.py
+
+
+Bad vs good naming
+# Poor naminga = 25000b = 5000c = a - b
+
+
+
+# Meaningful namingmonthly_salary = 25000monthly_expenses = 5000monthly_savings = monthly_salary - monthly_expenses
+
+
+
+Both programs perform the same calculation, but the second is much easier to understand and maintain.
+Constants
+PI = 3.14159MAX_ATTEMPTS = 3MINIMUM_AGE = 18
+
+
+
+Python does not enforce constants merely because their names are uppercase. Uppercase naming communicates that a value is intended to remain unchanged.
+8. Keywords vs built-in names
+This distinction is important for interviews.
+Reserved keywords	Built-in names
+Part of Python grammar	Predefined objects or functions
+Cannot be ordinary identifiers	Can be reassigned, but generally should not be
+if, for, while	print, sum, list, int
+
+Example of built-in name shadowing:
+list = 100numbers = list((1, 2, 3))
+
+
+
+Output:
+TypeError: 'int' object is not callable
+
+
+Internal working
+Before assignment:
+
+list -------> Built-in list class
+
+
+After list = 100:
+
+Current namespace
+│
+└── list ---> Integer object: 100
+
+Built-in namespace
+│
+└── list ---> Built-in list class
+
+
+When list() is called:
+    │
+    ├── Python finds the name in the current namespace
+    ├── The name refers to integer 100
+    └── TypeError
+
+
+Avoid using these built-in names as ordinary variables:
+list        tuple       dict        set
+str         int         float       bool
+sum         max         min         len
+print       input       type        id
+range       sorted      open        abs
+
+
+9. Validating identifiers
+Python provides the isidentifier() string method.
+print("student_name".isidentifier())print("1student".isidentifier())print("class".isidentifier())
+
+
+
+Output:
+True
+False
+True
+
+
+Notice that "class".isidentifier() returns True because it has the correct identifier structure. However, class is a reserved keyword.
+
+Therefore, complete validation requires checking both conditions.
+import keywordname = "student_name"is_valid = name.isidentifier() and not keyword.iskeyword(name)print(is_valid)
+
+
+
+Output:
+True
+
+
+Check identifier
+       │
+       ▼
+ Is its structure valid?
+       │
+   ┌───┴───┐
+   No      Yes
+   │        │
+Invalid     ▼
+       Is it a keyword?
+            │
+        ┌───┴───┐
+       Yes      No
+        │        │
+     Invalid    Valid
+
+
+10. Independent exercises
+Exercise 1 — Identify valid and invalid names
+Determine whether each identifier is valid and explain why.
+1.  student_age
+2.  2marks
+3.  _salary
+4.  first-name
+5.  True
+6.  total_marks
+7.  StudentName
+8.  student name
+9.  __value
+10. class
+11. marks2
+12. match
+13. print
+14. None
+15. total$
+
+
+Exercise 2 — Improve variable names
+Rewrite the following program using professional naming conventions.
+a = 50000b = 10000c = 5000d = a - b - cprint(d)
+
+
+
+Exercise 3 — Independent implementation
+Write a Python program that accepts an identifier from the user and determines whether it is a valid ordinary Python identifier.
+
+Test cases:
+Input: student_name
+Output: Valid identifier
+
+Input: 123name
+Output: Invalid identifier
+
+Input: for
+Output: Invalid identifier
+
+
+11. Interview questions
+1. What is an identifier in Python?
+2. What are the rules for naming identifiers?
+3. Is Python case-sensitive?
+4. What is the difference between a keyword and a built-in function?
+5. What are soft keywords?
+6. Can we use print as a variable name?
+7. Does Python enforce constants?
+8. What is the difference between snake_case and PascalCase?
+9. Why does "class".isidentifier() return True?
+10. What is built-in name shadowing?
+
+Lesson 1.3 — Assignment, Unpacking & Swapping Variables
+ADHI | Module 1 — Variables and Identifiers
+1. Learning scope
+Subtopic	Priority
+Single assignment	DO NOW
+Multiple assignment	DO NOW
+Chained assignment	DO NOW
+Sequential assignment	DO NOW
+Iterable unpacking	DO NOW
+Extended unpacking	DO NOW
+Swapping variables	DO NOW
+Object references and aliasing	DO NOW
+Nested unpacking	DO NOW
+Assignment expressions (:=)	DO LATER — Operators
+Custom object assignment behaviour	DO LATER — OOP
+
+Prerequisites: Variables, identifiers, assignment and basic object references.
+
+These concepts are particularly useful in Python programming, DSA algorithms, exchanging values, processing datasets and returning multiple results from functions.
+
+2. Single assignment
+Assigning an object to a single variable name is called single assignment.
+Syntax
+variable = expression
+
+
+
+Example
+age = 21salary = 25000name = "Adhi"
+
+
+
+Internal working
+Statement: age = 21
+
+        Evaluate RHS
+             |
+             v
+      Integer object (21)
+             ^
+             |
+          Bind name
+             |
+            age
+
+
+The right-hand side (RHS) is evaluated before the assignment is performed.
+x = 10x = x + 5print(x)
+
+
+
+Output:
+15
+
+
+Execution flow
+Step 1: x = 10
+
+x -------> 10
+
+Step 2: Evaluate x + 5
+
+10 + 5 = 15
+
+Step 3: Rebind x
+
+x -------> 15
+
+
+The integer object 10 is not modified. The name x is rebound to an integer object representing 15.
+
+3. Multiple assignment
+Python allows us to assign multiple values to multiple variables in a single statement.
+Syntax
+variable1, variable2, variable3 = value1, value2, value3
+
+
+
+Example
+name, age, salary = "Adhi", 21, 25000print(name)print(age)print(salary)
+
+
+
+Output:
+Adhi
+21
+25000
+
+
+Internal working
+Right-hand side:
+
+("Adhi", 21, 25000)
+    |     |     |
+    v     v     v
+  name   age  salary
+
+
+Conceptually, the values on the right are packed together and then unpacked into the corresponding targets.
+Important rule
+Without starred unpacking, the number of values must match the number of assignment targets.
+a, b, c = 10, 20
+
+
+
+Error:
+ValueError: not enough values to unpack
+
+
+Similarly:
+a, b = 10, 20, 30
+
+
+
+Error:
+ValueError: too many values to unpack
+
+
+
+4. Chained assignment
+Chained assignment binds multiple names to the same object.
+Syntax
+a = b = c = value
+
+
+
+Example
+a = b = c = 100print(a)print(b)print(c)
+
+
+
+Output:
+100
+100
+100
+
+
+Object reference diagram
+a ---------+
+           |
+b ---------+-------> Integer object (100)
+           |
+c ---------+
+
+
+The right-hand expression is evaluated once, and each target is assigned the resulting object.
+What happens during reassignment?
+a = b = c = 100b = 500print(a, b, c)
+
+
+
+Output:
+100 500 100
+
+
+Before reassignment:
+
+a ---------+
+           |
+b ---------+-------> 100
+           |
+c ---------+
+
+
+After b = 500:
+
+a ---------+
+           +-------> 100
+c ---------+
+
+b -----------------> 500
+
+
+Reassigning one name does not automatically reassign the others.
+Important distinction
+Multiple assignment	Chained assignment
+a, b = 10, 20	a = b = 10
+Assigns corresponding values	Assigns the same object
+Uses unpacking	Evaluates one RHS expression
+Values can be different	All names initially refer to the same object
+
+
+5. Sequential vs multiple assignment
+Consider these two programs.
+Sequential assignment
+a = 10b = 20a = bb = aprint(a, b)
+
+
+
+Output:
+20 20
+
+
+Dry run
+Statement	a	b
+a = 10	10	—
+b = 20	10	20
+a = b	20	20
+b = a	20	20
+
+The original value of a is lost from these bindings before the second assignment happens.
+Multiple assignment
+a = 10b = 20a, b = b, aprint(a, b)
+
+
+
+Output:
+20 10
+
+
+Why does this work? Python evaluates the entire right-hand side before assigning the values to the targets.
+
+6. Swapping variables
+Swapping means exchanging the values associated with two variables.
+Method 1 — Using a temporary variable
+a = 10b = 20temp = aa = bb = tempprint(a, b)
+
+
+
+Output:
+20 10
+
+
+Dry run
+Initial state:
+
+a = 10
+b = 20
+
+Step 1: temp = a
+
+a = 10
+b = 20
+temp = 10
+
+Step 2: a = b
+
+a = 20
+b = 20
+temp = 10
+
+Step 3: b = temp
+
+a = 20
+b = 10
+temp = 10
+
+
+Method 2 — Python unpacking
+a = 10b = 20a, b = b, aprint(a, b)
+
+
+
+Output:
+20 10
+
+
+Internal working
+Initial state:
+
+a -------> 10
+b -------> 20
+
+
+Statement: a, b = b, a
+
+Step 1: Evaluate RHS
+
+(b, a) ---> (20, 10)
+
+Step 2: Assign corresponding values
+
+a -------> 20
+b -------> 10
+
+
+This is the preferred Python technique.
+Interactive dry run — Swapping
+Variable a10
+
+
+Variable b20
+
+
+
+Initial assignment: a = 10, b = 20
+Previous
+1/3
+Next
+
+Other swapping techniques
+Method	Priority
+Temporary variable	DO NOW
+Python unpacking	DO NOW — Preferred
+Addition and subtraction	OPTIONAL
+XOR swapping	OPTIONAL — Bitwise operators
+Multiplication and division	SKIP
+
+Arithmetic-based swapping introduces unnecessary restrictions and potential numerical issues. Python unpacking is clearer and supports objects of different types.
+
+7. Iterable unpacking
+Unpacking means extracting individual elements from an iterable and assigning them to separate targets.
+List unpacking
+numbers = [10, 20, 30]a, b, c = numbersprint(a, b, c)
+
+
+
+Output:
+10 20 30
+
+
+Tuple unpacking
+student = ("Adhi", 21, 85)name, age, marks = studentprint(name, age, marks)
+
+
+
+String unpacking
+a, b, c = "AI!"print(a)print(b)print(c)
+
+
+
+Output:
+A
+I
+!
+
+
+Range unpacking
+a, b, c = range(1, 4)print(a, b, c)
+
+
+
+Output:
+1 2 3
+
+
+Classification
+Iterable Unpacking
+|
++-- List
+|   +-- [10, 20, 30]
+|
++-- Tuple
+|   +-- (10, 20, 30)
+|
++-- String
+|   +-- "ABC"
+|
++-- Range
+|   +-- range(3)
+|
++-- Other iterables
+    +-- Dictionaries (keys by default)
+    +-- Sets
+    +-- Generators
+
+
+Avoid relying on a particular unpacking order for sets because sets do not guarantee a particular iteration order.
+
+8. Extended unpacking — Star operator
+Python allows a starred assignment target to collect remaining elements into a list.
+Syntax
+first, *remaining = iterable
+
+
+
+Example 1 — Remaining elements
+numbers = [10, 20, 30, 40, 50]first, *remaining = numbersprint(first)print(remaining)
+
+
+
+Output:
+10
+[20, 30, 40, 50]
+
+
+Example 2 — Last element
+*remaining, last = numbersprint(remaining)print(last)
+
+
+
+Output:
+[10, 20, 30, 40]
+50
+
+
+Example 3 — Middle elements
+first, *middle, last = numbersprint(first)print(middle)print(last)
+
+
+
+Output:
+10
+[20, 30, 40]
+50
+
+
+Text diagram
+Input: [10, 20, 30, 40, 50]
+
+        10   20   30   40   50
+         |    |    |    |    |
+         |    +----+----+    |
+         |         |         |
+         v         v         v
+       first     middle     last
+         |         |         |
+        10    [20,30,40]    50
+
+
+Important rules
+- The starred target collects elements into a list.
+- Only one starred target is allowed at each unpacking level.
+- The starred target can collect zero elements.
+- Enough elements must exist for the non-starred targets.
+a, *b, c = [10, 20]print(a, b, c)
+
+
+
+Output:
+10 [] 20
+
+
+
+9. Nested unpacking
+Nested unpacking extracts values from nested iterable structures.
+student = ("Adhi", (85, 90, 95))name, (maths, python, dsa) = studentprint(name)print(maths)print(python)print(dsa)
+
+
+
+Output:
+Adhi
+85
+90
+95
+
+
+Structure
+student
+|
++-- "Adhi" ----------------> name
+|
++-- (85, 90, 95)
+    |
+    +-- 85 ----------------> maths
+    +-- 90 ----------------> python
+    +-- 95 ----------------> dsa
+
+
+The unpacking targets must match the corresponding nested structure.
+
+10. Object references and aliasing
+This is one of the most important concepts in Python.
+
+When two or more names refer to the same object, they are aliases for that object.
+a = [10, 20, 30]b = a
+
+
+
+Memory representation
+a ---------+
+           |
+           +-------> List object
+           |         [10, 20, 30]
+b ---------+
+
+
+Now modify the list:
+b.append(40)print(a)print(b)
+
+
+
+Output:
+[10, 20, 30, 40]
+[10, 20, 30, 40]
+
+
+After mutation
+a ---------+
+           |
+           +-------> Same list object
+           |         [10, 20, 30, 40]
+b ---------+
+
+
+Both names refer to the same list. Therefore, modifying that list through either name is observable through the other.
+Dangerous chained assignment
+a = b = c = []a.append(100)print(a)print(b)print(c)
+
+
+
+Output:
+[100]
+[100]
+[100]
+
+
+If you want three independent lists, write:
+a, b, c = [], [], []
+
+
+
+Shared lists:
+
+a ----+
+b ----+-------> [100]
+c ----+
+
+
+Independent lists:
+
+a ------------> []
+
+b ------------> []
+
+c ------------> []
+
+
+We will explore mutability, shallow copies and deep copies in the data types module.
+
+11. Time and space complexity
+Under the usual assumptions used in DSA:
+Operation	Time	Auxiliary space
+Simple name assignment	O(1)	O(1)
+Swapping two references	O(1)	O(1)
+Unpacking n elements	O(n)	Depends on implementation and targets
+Starred unpacking of n elements	O(n)	O(n) worst case
+Assigning an existing list to another name	O(1)	O(1)
+Shallow copying a list of n elements	O(n)	O(n)
+
+Assignment of an existing object does not automatically copy all its contents.
+
+The cost of evaluating the right-hand expression must be considered separately.
+
+12. Practical applications
+DSA — Swapping array elements
+Swapping is frequently used in sorting algorithms.
+numbers = [30, 10, 20]numbers[0], numbers[1] = numbers[1], numbers[0]print(numbers)
+
+
+
+Output:
+[10, 30, 20]
+
+
+DSA — Updating algorithm state
+a, b = 0, 1a, b = b, a + b
+
+
+
+This assignment technique is useful when generating Fibonacci numbers.
+Software engineering — Multiple return values
+def calculate(a, b):    return a + b, a - btotal, difference = calculate(20, 10)print(total)print(difference)
+
+
+
+Output:
+30
+10
+
+
+AI/ML — Dataset dimensions
+A common NumPy operation is:
+rows, columns = dataset.shape
+
+
+
+For a two-dimensional dataset with shape (1000, 5):
+dataset.shape = (1000, 5)
+                   |   |
+                   v   v
+                 rows columns
+
+
+This allows us to determine the dimensions of a dataset.
+
+13. Common mistakes and debugging
+Mistake	Consequence
+a, b = 10, 20, 30	ValueError
+a, b = 10	TypeError
+*a, *b = numbers	SyntaxError
+Sequential swapping without preserving the original value	Incorrect result
+a = b = [] when independent lists are required	Unintended shared state
+Assuming assignment creates a copy	Aliasing bugs
+Relying on set iteration order	Unreliable assumptions about element positions
+
+
+14. GitHub-ready revision notes
+PYTHON ASSIGNMENT AND UNPACKING
+================================
+
+1. Single Assignment
+   a = 10
+
+2. Multiple Assignment
+   a, b = 10, 20
+
+3. Chained Assignment
+   a = b = c = 10
+
+4. Swapping
+   a, b = b, a
+
+5. Iterable Unpacking
+   a, b, c = [10, 20, 30]
+
+6. Extended Unpacking
+   first, *remaining = numbers
+
+7. Nested Unpacking
+   a, (b, c) = (1, (2, 3))
+
+8. Aliasing
+   a = [1, 2, 3]
+   b = a
+
+KEY PRINCIPLES
+--------------------------------
+- RHS expressions are evaluated before
+  assignment to the targets.
+
+- Assignment binds names to objects.
+
+- Assignment does not automatically
+  create a copy of an object.
+
+- Multiple names can refer to the
+  same object.
+
+- Starred unpacking collects remaining
+  elements into a list.
+
+- Python unpacking is the preferred
+  technique for swapping variables.
+
+
+15. Independent coding exercises
+Solutions are intentionally withheld.
+No.	Difficulty	Problem
+1	Beginner	Assign five values to five variables in a single statement.
+2	Beginner	Swap two numbers using a temporary variable.
+3	Beginner	Swap two numbers using unpacking.
+4	Beginner	Unpack a string containing four characters.
+5	Beginner	Extract the first and last elements of a list using unpacking.
+6	Intermediate	Rotate three variable values from (a,b,c) to (c,a,b).
+7	Intermediate	Extract first, middle and last elements using starred unpacking.
+8	Intermediate	Unpack a nested student record containing name, age and three marks.
+9	Intermediate	Create three independent lists and demonstrate that modifying one does not affect the others.
+10	Applied	Swap the first and last elements of a list without using an additional named variable.
+11	Applied	Generate the first ten Fibonacci numbers using multiple assignment.
+12	Advanced	Rotate a non-empty list by one position to the right using unpacking.
+
+16. Output-based competency test
+Predict the output before executing the programs.
+Assignment and unpacking assessment
+0/10 answered · Target: 8/10Question 1
+a = b = 10
+b = 20
+print(a, b)
+
+Predict the output.
+
+
+
+Question 2
+a, b = 5, 10
+a, b = b, a + b
+print(a, b)
+
+Predict the output.
+
+
+
+Question 3
+a, *b, c = [1, 2, 3, 4, 5]
+print(a, b, c)
+
+Predict the output.
+
+
+
+Question 4
+a = b = [1, 2]
+b.append(3)
+print(a, b)
+
+Predict the output.
+
+
+
+Question 5
+a, b = [], []
+a.append(10)
+print(a, b)
+
+Predict the output.
+
+
+
+Question 6
+a, b = 100
+
+Identify the error.
+
+
+
+Question 7
+a, *b = [10]
+print(a, b)
+
+Predict the output.
+
+
+
+Question 8
+a, b, c = 1, 2, 3
+a, b, c = c, a, b
+print(a, b, c)
+
+Predict the output.
+
+
+
+Question 9
+a, (b, c) = (10, (20, 30))
+print(a, b, c)
+
+Predict the output.
+
+
+
+Question 10
+a = [1, 2]
+b = a
+b = [3, 4]
+print(a, b)
+
+Predict the output.
+
+
+Submit competency test
+17. Interview questions
+1. What is multiple assignment in Python?
+2. What is chained assignment?
+3. How does Python swap two variables without a temporary named variable?
+4. What is iterable unpacking?
+5. What is extended unpacking?
+6. What type of object does a starred unpacking target receive?
+7. What is aliasing?
+8. Does assignment create a copy of an object?
+9. Why can a = b = [] cause bugs?
+10. What is the difference between reassignment and mutation?
+
+
+
+Lesson 1.4 — Python Objects, Identity, References & Memory Management
+ADHI | Module 1 — Variables and Identifiers
+
+This lesson is particularly important because it explains how Python works behind the scenes. Understanding it will make learning lists, dictionaries, functions, OOP, linked lists and memory-efficient AI/ML applications much easier.
+
+All diagrams below are copyable and GitHub-compatible.
+
+1. Learning scope
+Subtopic
+
+Priority
+
+Everything in Python is an object
+
+DO NOW
+
+Object identity, type and value
+
+DO NOW
+
+id()
+
+DO NOW
+
+type()
+
+DO NOW
+
+isinstance()
+
+DO NOW
+
+Object references
+
+DO NOW
+
+Namespaces
+
+DO NOW
+
+Mutable and immutable objects
+
+DO NOW
+
+Equality vs identity
+
+DO NOW
+
+Reference counting
+
+DO NOW — conceptual
+
+Garbage collection
+
+DO NOW — conceptual
+
+Stack and heap memory
+
+DO NOW — conceptual
+
+Integer caching
+
+OPTIONAL
+
+String interning
+
+OPTIONAL
+
+Memory allocation internals
+
+DO LATER
+
+CPython allocator implementation
+
+SKIP for now
+
+Prerequisites: Variables, assignment, reassignment, unpacking and basic familiarity with lists.
+
+2. Everything in Python is an object
+Python represents its data using objects. Integers, strings, lists, functions and even classes are objects.
+
+Every Python object has three fundamental properties:
+
+Python Object
+│
+├── Identity
+│   └── What uniquely identifies this object
+│
+├── Type
+│   └── What kind of object it is
+│
+└── Value
+    └── The data represented by the object
+For example:
+
+x = 100
+
+Conceptual representation:
+
+Variable name                 Python object
+
+                         +--------------------+
+x ---------------------> | Identity: unique   |
+                         | Type: int          |
+                         | Value: 100         |
+                         +--------------------+
+We can inspect these properties:
+
+x = 100
+
+print(id(x))
+print(type(x))
+print(x)
+
+Possible output:
+
+140728345678912
+<class 'int'>
+100
+The identity number shown here is illustrative. Your actual output may differ.
+
+Property
+
+Description
+
+Access
+
+Identity
+
+Unique identity during the object's lifetime
+
+id(x)
+
+Type
+
+Determines supported operations and behaviour
+
+type(x)
+
+Value
+
+Data represented by the object
+
+x
+
+An object's identity and type do not change during its lifetime. Its value may change if it is mutable.
+
+3. The id() function
+The id() function returns an integer representing an object's identity.
+
+Syntax
+id(object)
+
+Example
+a = 100
+b = a
+
+print(id(a))
+print(id(b))
+print(id(a) == id(b))
+
+The first two identity values will be identical, and the final output will be:
+
+True
+Internal representation
+a = 100
+b = a
+
+a ---------+
+           |
+           v
+      +-----------+
+      | int: 100  |
+      | ID: A     |
+      +-----------+
+           ^
+           |
+b ---------+
+Both names refer to the same object.
+
+After reassignment
+a = 100
+b = a
+
+a = 200
+
+print(id(a) == id(b))
+
+Output:
+
+False
+Before reassignment:
+
+a ----+
+      +----> Object A: 100
+b ----+
+
+
+After a = 200:
+
+a ---------> Object B: 200
+
+b ---------> Object A: 100
+Is id() a memory address?
+In CPython, the standard and most widely used Python implementation, id() corresponds to the object's memory address.
+
+However, Python's language specification guarantees object identity, not a particular physical memory address implementation.
+
+Important rules:
+
+An identity remains constant throughout an object's lifetime.
+
+Two simultaneously existing distinct objects have different identities.
+
+An identity may be reused after the original object is destroyed.
+
+Do not write programs that depend on specific identity numbers.
+
+4. The type() function
+The type() function returns an object's type.
+
+Syntax
+type(object)
+
+Example
+a = 10
+b = 3.14
+c = "Python"
+d = True
+e = [1, 2, 3]
+f = (1, 2, 3)
+g = {"name": "Adhi"}
+h = None
+
+print(type(a))
+print(type(b))
+print(type(c))
+print(type(d))
+print(type(e))
+print(type(f))
+print(type(g))
+print(type(h))
+
+Output:
+
+<class 'int'>
+<class 'float'>
+<class 'str'>
+<class 'bool'>
+<class 'list'>
+<class 'tuple'>
+<class 'dict'>
+<class 'NoneType'>
+Why does type matter?
+An object's type determines which operations are supported.
+
+print(10 + 20)
+print("AI" + "ML")
+print([1, 2] + [3, 4])
+
+Output:
+
+30
+AIML
+[1, 2, 3, 4]
+The same + operator behaves differently depending on the operand types.
+
+                 + Operator
+                      |
+       +--------------+--------------+
+       |              |              |
+       v              v              v
+    Integers        Strings         Lists
+       |              |              |
+    Addition     Concatenation   Concatenation
+       |              |              |
+    10 + 20      "AI" + "ML"    [1] + [2]
+       |              |              |
+       30           "AIML"         [1, 2]
+This concept will later connect to polymorphism and operator overloading.
+
+5. The isinstance() function
+The isinstance() function checks whether an object is an instance of a specified class or one of its subclasses.
+
+Syntax
+isinstance(object, class_or_type)
+
+Example
+age = 21
+
+print(isinstance(age, int))
+print(isinstance(age, str))
+print(isinstance(age, float))
+
+Output:
+
+True
+False
+False
+Checking multiple types
+value = 3.14
+
+print(isinstance(value, (int, float)))
+
+Output:
+
+True
+Practical input validation
+salary = 25000
+
+if isinstance(salary, (int, float)):
+    print("Numeric value")
+else:
+    print("Invalid value")
+
+Difference between type() and isinstance()
+type()
+
+isinstance()
+
+Returns the object's exact type
+
+Returns True or False
+
+Useful for inspecting objects
+
+Useful for checking object types
+
+Exact type comparison excludes subclasses
+
+Supports inheritance
+
+type(x) is int
+
+isinstance(x, int)
+
+Consider:
+
+print(type(True) is int)
+print(isinstance(True, int))
+
+Output:
+
+False
+True
+Why?
+
+Python's bool type is a subclass of int.
+
+object
+   |
+   +-- int
+        |
+        +-- bool
+             |
+             +-- True
+             +-- False
+Consequently:
+
+print(True + True)
+print(True + False)
+print(False + False)
+
+Output:
+
+2
+1
+0
+We will study this behaviour in detail during Boolean data types.
+
+Professional recommendation: Prefer isinstance() when checking compatibility with a type and its subclasses. Use exact type() comparisons when you specifically need to exclude subclasses.
+
+6. Object references
+A reference connects a name to an object.
+
+a = [10, 20, 30]
+b = a
+c = b
+
+a --------+
+          |
+b --------+-------> List object
+          |         [10, 20, 30]
+c --------+
+There are three names, but only one list object in this example.
+
+print(id(a) == id(b))
+print(id(b) == id(c))
+
+Output:
+
+True
+True
+Now:
+
+b.append(40)
+
+print(a)
+print(b)
+print(c)
+
+Output:
+
+[10, 20, 30, 40]
+[10, 20, 30, 40]
+[10, 20, 30, 40]
+Reference assignment vs copying
+a = [10, 20, 30]
+b = a
+c = a.copy()
+
+a --------+
+          |
+          +-------> Object A
+b --------+         [10, 20, 30]
+
+
+c ----------------> Object B
+                    [10, 20, 30]
+Although both list objects contain equal values, they are distinct objects.
+
+a.append(40)
+
+print(b)
+print(c)
+
+Output:
+
+[10, 20, 30, 40]
+[10, 20, 30]
+This distinction is essential when manipulating datasets and implementing algorithms.
+
+7. Identity vs equality
+Python provides different operators for checking equality and identity.
+
+Operator
+
+Meaning
+
+==
+
+Checks equality
+
+!=
+
+Checks inequality
+
+is
+
+Checks whether two references identify the same object
+
+is not
+
+Checks whether two references identify different objects
+
+Example
+a = [1, 2, 3]
+b = [1, 2, 3]
+c = a
+
+print(a == b)
+print(a is b)
+print(a is c)
+print(a == c)
+
+Output:
+
+True
+False
+True
+True
+Copyable reference diagram
+a --------+
+          +-------> Object A: [1, 2, 3]
+c --------+
+
+
+b ----------------> Object B: [1, 2, 3]
+
+
+a == b  --> True   (Equal contents)
+a is b  --> False  (Different objects)
+
+a == c  --> True   (Equal contents)
+a is c  --> True   (Same object)
+Interactive demonstration
+Separate lists
+Shared reference
+Different values
+a = [1, 2, 3]
+b = [1, 2, 3]
+
+a
+
+Object A
+[1, 2, 3]
+
+b
+
+Object B
+[1, 2, 3]
+
+a == b
+
+True
+
+a is b
+
+False
+
+Professional use of is
+Use is when checking against None.
+
+result = None
+
+if result is None:
+    print("No result available")
+
+Avoid using is to compare numeric or string values.
+
+# Preferred
+if username == "Adhi":
+    print("Welcome")
+
+Golden rule: Use == for value comparison and is for object identity.
+
+8. Mutable and immutable objects
+Mutable objects
+Mutable objects can be modified after their creation without changing their identity.
+
+Examples:
+
+numbers = [10, 20, 30]
+
+before = id(numbers)
+
+numbers.append(40)
+
+after = id(numbers)
+
+print(before == after)
+
+Output:
+
+True
+Before append:
+
+numbers ----> Object A: [10, 20, 30]
+
+
+After append:
+
+numbers ----> Object A: [10, 20, 30, 40]
+
+Identity remains the same.
+Value changes.
+Immutable objects
+Immutable objects cannot have their value modified after creation.
+
+x = 10
+before = id(x)
+
+x = x + 5
+
+after = id(x)
+
+print(before == after)
+
+Output:
+
+False
+Before:
+
+x ----------> Object A: 10
+
+
+Evaluate x + 5:
+
+10 + 5 = 15
+
+
+After reassignment:
+
+x ----------> Object B: 15
+
+Object A itself is not modified.
+Classification
+Python Objects
+│
+├── Mutable
+│   ├── list
+│   ├── dict
+│   ├── set
+│   ├── bytearray
+│   └── Many user-defined objects
+│
+└── Immutable
+    ├── int
+    ├── float
+    ├── complex
+    ├── bool
+    ├── str
+    ├── tuple
+    ├── range
+    ├── frozenset
+    ├── bytes
+    └── NoneType
+Important exception-like situation: Tuple containing a list
+A tuple is immutable, but it can contain references to mutable objects.
+
+data = (10, [20, 30])
+
+data[1].append(40)
+
+print(data)
+
+Output:
+
+(10, [20, 30, 40])
+Tuple object
++------------+--------------+
+| Ref to 10  | Ref to list  |
++------------+--------------+
+      |              |
+      v              v
+     10        [20, 30, 40]
+The tuple's references have not changed. The referenced list has been modified.
+
+We will cover mutable and immutable objects more deeply in Module 2.
+
+9. Namespaces in Python
+A namespace is a mapping between names and objects.
+
+Consider:
+
+name = "Adhi"
+age = 21
+salary = 25000
+
+Conceptually:
+
+Namespace
++------------+----------------------+
+| Name       | Object reference     |
++------------+----------------------+
+| name       | ---> "Adhi"          |
+| age        | ---> 21              |
+| salary     | ---> 25000           |
++------------+----------------------+
+Python uses different namespaces to organize names and prevent unrelated parts of programs from interfering unnecessarily.
+
+Types of namespaces
+Python Namespaces
+│
+├── Built-in namespace
+│   └── print, len, int, sum, etc.
+│
+├── Global namespace
+│   └── Names defined at module level
+│
+├── Enclosing namespace
+│   └── Names in enclosing functions
+│
+└── Local namespace
+    └── Names inside the current function
+Example
+x = 100
+
+def display():
+    x = 200
+    print(x)
+
+display()
+print(x)
+
+Output:
+
+200
+100
+Global namespace
++------------+
+| x -> 100   |
++------------+
+
+Local namespace of display()
++------------+
+| x -> 200   |
++------------+
+The two x names belong to different scopes.
+
+LEGB rule
+For ordinary name lookup inside a function, Python generally searches according to the LEGB rule.
+
+Name lookup
+     |
+     v
++------------------+
+| L - Local        |
++------------------+
+     | Not found
+     v
++------------------+
+| E - Enclosing    |
++------------------+
+     | Not found
+     v
++------------------+
+| G - Global       |
++------------------+
+     | Not found
+     v
++------------------+
+| B - Built-in     |
++------------------+
+     | Not found
+     v
+   NameError
+Functions, scope, closures, global and nonlocal will be covered separately in greater depth.
+
+10. Python memory management
+Python manages object memory automatically.
+
+Unlike languages where programmers may explicitly allocate and release memory, ordinary Python programs generally rely on the runtime to manage object lifetimes.
+
+High-level architecture
+Python Source Code
+        |
+        v
+Python Runtime
+        |
+        +-- Namespaces and bindings
+        |
+        +-- Object allocation
+        |
+        +-- Object references
+        |
+        +-- Object lifetime management
+        |
+        +-- Garbage collection
+        |
+        v
+Underlying system memory
+Stack and heap memory
+Stack / execution frames
+
+Heap / object memory
+
+Associated with active function execution
+
+Stores Python objects in typical implementations
+
+Contains execution information and local references
+
+Contains lists, dictionaries, integers and other objects
+
+Frames track function execution
+
+Objects may outlive a function call
+
+Conceptual execution frame       Object memory
+
++----------------------+         +-------------+
+| calculate()          |         | Integer: 10 |
+|                      |         +-------------+
+| a --------------------------->       ^
+|                      |               |
+| b -------------------+               |
++----------------------+ |              |
+                         |              |
+                         v              |
+                    +-------------+     |
+                    | List object |     |
+                    | [10,20,30]  |     |
+                    +-------------+
+This is a conceptual representation, not a literal CPython memory layout. Python frames and implementation details are more complex than the traditional stack-versus-heap model.
+
+Do not memorize the oversimplification that all variables are stored on the stack and all objects on the heap as a universal Python guarantee.
+
+11. Reference counting
+CPython primarily uses reference counting to manage object lifetimes, supplemented by a cyclic garbage collector.
+
+Reference counting tracks references to an object.
+
+Example
+a = [10, 20]
+b = a
+c = a
+
+Step 1: a = [10, 20]
+
+a -------> Object A
+
+Named references shown: 1
+
+
+Step 2: b = a
+
+a ----+
+      +--> Object A
+b ----+
+
+Named references shown: 2
+
+
+Step 3: c = a
+
+a ----+
+b ----+--> Object A
+c ----+
+
+Named references shown: 3
+Now remove references:
+
+del b
+del c
+
+a -------> Object A
+
+Named references shown: 1
+Finally:
+
+del a
+
+If no other references remain, an ordinary CPython object managed through reference counting can be deallocated.
+
+Inspecting reference counts
+import sys
+
+numbers = [10, 20, 30]
+
+print(sys.getrefcount(numbers))
+
+another = numbers
+
+print(sys.getrefcount(numbers))
+
+The second count will ordinarily be higher because another reference has been introduced.
+
+Important: sys.getrefcount() itself introduces a temporary reference. Runtime and implementation details can also affect the reported count. Do not treat the number of visible variable names as the exact runtime reference count.
+
+12. Garbage collection
+Garbage collection helps reclaim memory occupied by objects that are no longer reachable or needed.
+
+Why reference counting alone is insufficient
+Consider two lists referencing each other:
+
+a = []
+b = []
+
+a.append(b)
+b.append(a)
+
+a ----> Object A
+            |
+            v
+        Object B <---- b
+            |
+            |
+            +----> Object A
+Now delete the external names:
+
+del a
+del b
+
+No external names remain.
+
+      +----------------+
+      |                |
+      v                |
+  Object A -------> Object B
+The objects reference each other, forming a reference cycle.
+
+Even though the program can no longer reach these objects through its original names, their internal references remain.
+
+CPython's cyclic garbage collector can detect and reclaim eligible unreachable cycles.
+
+Garbage collector module
+import gc
+
+print(gc.isenabled())
+
+To request a garbage collection:
+
+gc.collect()
+
+Memory management workflow
+Object created
+      |
+      v
+Object referenced and used
+      |
+      v
+External references removed
+      |
+      v
+Is the object still reachable?
+      |
+  +---+---+
+  |       |
+ Yes      No
+  |       |
+ Retain   Eligible for reclamation
+          through reference counting
+          or garbage collection
+Normally, you do not need to call gc.collect() manually. It is more relevant when diagnosing memory behaviour or working with specialized applications.
+
+13. Integer caching and object interning
+Priority: OPTIONAL — useful for understanding unexpected identity comparisons.
+
+Creating multiple immutable objects with the same value does not always mean Python allocates separate objects.
+
+CPython may reuse certain existing objects as an optimization.
+
+Integer caching
+a = 10
+b = 10
+
+print(a == b)
+print(a is b)
+
+In typical CPython environments:
+
+True
+True
+CPython commonly caches integers in the range -5 through 256.
+
+However, identity reuse outside this range can also occur because of compiler optimizations and execution context.
+
+a = 1000
+b = 1000
+
+print(a is b)
+
+Do not assume the result will always be True or always be False.
+
+Conceptual caching diagram
+Without object reuse:
+
+a --------> Object A: 10
+
+b --------> Object B: 10
+
+
+With object reuse:
+
+a ----+
+      +---> Existing integer object: 10
+b ----+
+String interning
+Interning is a technique that allows certain equivalent strings to share an object.
+
+import sys
+
+a = sys.intern("machine_learning")
+b = sys.intern("machine_learning")
+
+print(a is b)
+
+Output:
+
+True
+String interning can improve certain lookup and comparison operations.
+
+But automatic interning behaviour is implementation-dependent.
+
+Interview takeaway: Caching and interning are optimizations, not reasons to replace == with is.
+
+14. Inspecting object memory using sys.getsizeof()
+The sys.getsizeof() function reports the size directly attributed to an object in bytes.
+
+import sys
+
+a = 10
+b = 3.14
+c = "Python"
+d = [10, 20, 30]
+
+print(sys.getsizeof(a))
+print(sys.getsizeof(b))
+print(sys.getsizeof(c))
+print(sys.getsizeof(d))
+
+Actual results depend on the Python implementation, version and system architecture.
+
+Important limitation
+For a container such as a list, sys.getsizeof() does not recursively include the sizes of all referenced objects.
+
+List object
++--------------------------+
+| Metadata                 |
+| Reference 1 ------------+----> Integer object
+| Reference 2 ------------+----> String object
+| Reference 3 ------------+----> Dictionary object
++--------------------------+
+       |
+       v
+sys.getsizeof(list) measures
+the list object's direct size,
+not all referenced objects.
+This matters when analyzing memory consumption in large datasets.
+
+15. Practical applications
+A. DSA — In-place array modification
+def reverse_array(numbers):
+    numbers.reverse()
+
+arr = [10, 20, 30]
+
+reverse_array(arr)
+
+print(arr)
+
+Output:
+
+[30, 20, 10]
+The function receives a reference to the same list object. Modifying that object is visible outside the function.
+
+Caller namespace          Function namespace
+
+arr ---------+       +--------- numbers
+             |       |
+             v       v
+         Same list object
+         [10, 20, 30]
+                |
+             reverse()
+                |
+         [30, 20, 10]
+This is essential for understanding in-place algorithms.
+
+B. Software engineering — Avoiding shared configuration bugs
+default_config = {
+    "debug": False,
+    "timeout": 30
+}
+
+user_config = default_config.copy()
+
+user_config["debug"] = True
+
+print(default_config)
+print(user_config)
+
+Output:
+
+{'debug': False, 'timeout': 30}
+{'debug': True, 'timeout': 30}
+Creating a separate dictionary prevents these top-level modifications from affecting the original configuration. Nested mutable values may still be shared in a shallow copy.
+
+C. AI/ML — Protecting original datasets
+original_data = [10, 20, 30, 40]
+
+processed_data = original_data.copy()
+
+processed_data[0] = 100
+
+print(original_data)
+print(processed_data)
+
+Output:
+
+[10, 20, 30, 40]
+[100, 20, 30, 40]
+In machine learning, distinguishing copies, views and references is important when working with NumPy arrays, Pandas DataFrames and tensors.
+
+We will revisit this specifically during NumPy and PyTorch.
+
+16. Time and space complexity
+Operation
+
+Time complexity
+
+Auxiliary space
+
+Binding a name to an existing object
+
+O(1)
+
+O(1)
+
+Reference assignment b = a
+
+O(1)
+
+O(1)
+
+Identity comparison a is b
+
+O(1)
+
+O(1)
+
+List equality comparison
+
+O(n) worst case*
+
+O(1)*
+
+Shallow list copy
+
+O(n)
+
+O(n)
+
+List append
+
+O(1) amortized
+
+O(1) amortized additional space
+
+Accessing an id() in CPython
+
+O(1)
+
+O(1)
+
+*Assuming constant-time element comparisons and no nested recursive comparison costs.
+
+For equality comparisons involving arbitrary objects, complexity depends on their implemented equality behaviour.
+
+17. Common mistakes
+Mistake
+
+Correct understanding
+
+Treating a variable as the object itself
+
+A variable name refers to an object
+
+Assuming assignment copies objects
+
+Assignment creates or changes a binding
+
+Using is instead of == for numbers
+
+Use equality for value comparison
+
+Assuming id() is universally a memory address
+
+It represents identity
+
+Assuming immutable objects cannot contain mutable objects
+
+Tuples can reference mutable objects
+
+Assuming del always destroys an object
+
+It removes a binding or target; other references may remain
+
+Treating reference count as the number of variable names
+
+Runtime references may also exist
+
+Assuming garbage collection immediately releases every object
+
+Timing depends on the implementation
+
+Using sys.getsizeof() as total nested memory usage
+
+It reports direct object size
+
+Depending on integer caching
+
+Caching behaviour is implementation-dependent
+
+18. GitHub-ready revision notes
+PYTHON OBJECTS AND MEMORY MANAGEMENT
+========================================
+
+1. OBJECTS
+   Every Python object has:
+   - Identity
+   - Type
+   - Value
+
+2. IDENTITY
+   id(obj) returns an integer representing
+   the identity of an object.
+
+3. TYPE
+   type(obj) returns the object's type.
+
+4. TYPE CHECKING
+   isinstance(obj, type) checks whether an
+   object is an instance of a type or subclass.
+
+5. REFERENCES
+   Assignment binds names to objects.
+   Multiple names may reference one object.
+
+6. EQUALITY VS IDENTITY
+   ==     : Equality
+   !=     : Inequality
+   is     : Same object
+   is not : Different objects
+
+7. MUTABILITY
+   Mutable objects can change in place.
+   Immutable objects cannot change their value.
+
+8. NAMESPACES
+   A namespace maps names to objects.
+
+9. LEGB RULE
+   Local -> Enclosing -> Global -> Built-in
+
+10. MEMORY MANAGEMENT
+    Python automatically manages object memory.
+
+11. REFERENCE COUNTING
+    CPython tracks object references.
+
+12. GARBAGE COLLECTION
+    CPython can reclaim unreachable
+    reference cycles.
+
+13. OBJECT INTERNING
+    Certain immutable objects may be reused.
+
+14. MEMORY SIZE
+    sys.getsizeof() reports direct object size.
+
+KEY RULES
+----------------------------------------
+- Assignment is not copying.
+- Reassignment is not mutation.
+- Equality is not identity.
+- Removing a name does not necessarily
+  destroy its object.
+- Do not rely on implementation-specific
+  caching or memory addresses.
+19. Independent coding exercises
+Solutions will be provided only after your attempt or explicit request.
+
+No.
+
+Level
+
+Exercise
+
+1
+
+Beginner
+
+Create five objects of different types and print their identity, type and value.
+
+2
+
+Beginner
+
+Check whether a value is an integer, float or string using isinstance().
+
+3
+
+Beginner
+
+Create two names referencing the same object and verify their identity.
+
+4
+
+Beginner
+
+Create two separate lists with identical contents. Compare equality and identity.
+
+5
+
+Intermediate
+
+Demonstrate reassignment using an integer and mutation using a list.
+
+6
+
+Intermediate
+
+Create a list alias and a shallow copy. Modify the original and observe both.
+
+7
+
+Intermediate
+
+Write a function that modifies a list without returning it.
+
+8
+
+Intermediate
+
+Demonstrate local and global variables using a function.
+
+9
+
+Applied
+
+Compare the direct memory sizes of lists containing 10, 100 and 1,000 elements.
+
+10
+
+Applied
+
+Demonstrate how an additional object reference affects sys.getrefcount().
+
+11
+
+Advanced
+
+Create two independent configuration dictionaries and modify one without affecting the other.
+
+12
+
+Advanced
+
+Create a reference cycle and investigate it using the gc module.
+
+Exercises 9, 10 and 12 are exploratory rather than essential placement requirements.
+
+20. Output-based competency assessment
+Predict the outputs without executing the programs.
+
+Objects and memory assessment
+0/10 answered · Passing target: 8/10
+Question 1
+
+a = [1, 2]
+b = a
+print(a is b)
+
+Predict the output.
+
+Output and reasoning...
+
+Question 2
+
+a = [1, 2]
+b = [1, 2]
+print(a == b, a is b)
+
+Predict the output.
+
+Output and reasoning...
+
+Question 3
+
+a = 10
+b = a
+a = 20
+print(a, b)
+
+Predict the output.
+
+Output and reasoning...
+
+Question 4
+
+a = [10, 20]
+b = a
+b.append(30)
+print(a)
+
+Predict the output.
+
+Output and reasoning...
+
+Question 5
+
+a = [1, 2]
+b = a.copy()
+b.append(3)
+print(a, b)
+
+Predict the output.
+
+Output and reasoning...
+
+Question 6
+
+print(type(True) is int)
+print(isinstance(True, int))
+
+Predict both outputs.
+
+Output and reasoning...
+
+Question 7
+
+a = [10, 20]
+b = a
+del a
+print(b)
+
+Predict the output.
+
+Output and reasoning...
+
+Question 8
+
+x = 100
+
+def show():
+    x = 200
+    print(x)
+
+show()
+print(x)
+
+Predict both outputs.
+
+Output and reasoning...
+
+Question 9
+
+a = (10, [20, 30])
+a[1].append(40)
+print(a)
+
+Predict the output.
+
+Output and reasoning...
+
+Question 10
+
+a = [1, 2]
+b = a
+b = [3, 4]
+print(a is b)
+print(a, b)
+
+Predict both outputs.
+
+Output and reasoning...
+
+21. Interview question bank
+No.
+
+Question
+
+Difficulty
+
+1
+
+What is an object in Python?
+
+Basic
+
+2
+
+What are the three properties of an object?
+
+Basic
+
+3
+
+What does id() return?
+
+Basic
+
+4
+
+What is the difference between type() and isinstance()?
+
+Basic
+
+5
+
+Explain identity versus equality.
+
+Essential
+
+6
+
+What is object aliasing?
+
+Essential
+
+7
+
+Does variable assignment copy an object?
+
+Essential
+
+8
+
+What is the difference between mutation and reassignment?
+
+Essential
+
+9
+
+Explain mutable and immutable objects.
+
+Essential
+
+10
+
+Can a tuple contain a mutable object?
+
+Intermediate
+
+11
+
+What is a namespace?
+
+Intermediate
+
+12
+
+Explain the LEGB rule.
+
+Intermediate
+
+13
+
+How does Python manage memory?
+
+Intermediate
+
+14
+
+What is reference counting?
+
+Intermediate
+
+15
+
+What is a reference cycle?
+
+Intermediate
+
+16
+
+Why does CPython need cyclic garbage collection?
+
+Intermediate
+
+17
+
+What is integer caching?
+
+Advanced
+
+18
+
+What is string interning?
+
+Advanced
+
+19
+
+Does del immediately destroy an object?
+
+Intermediate
+
+20
+
+What are the limitations of sys.getsizeof()?
+
+Advanced
+
+22. Official learning resources
+Resource
+
+Purpose
+
+Python Data Model
+
+Objects, identity, type and value
+
+Python Built-in Functions
+
+id(), type(), isinstance()
+
+Python Execution Model
+
+Namespaces and scope
+
+Garbage Collection Module
+
+Garbage collection
+
+Python sys Module
+
+Reference counts and memory sizes
+
+Python Memory Management
+
+Advanced CPython internals
+
+Python Tutor
+
+Visualizing objects and references
+
+These are official reference links and a visualization resource. The explanations are original learning notes, not extracts from your Core Python textbook.
+
+23. Competency checklist
+Lesson 1.4 — Mastery tracker
+
+0/10
+
+
+Explain identity, type and value
+
+Use id(), type() and isinstance() independently
+
+Differentiate equality and identity
+
+Understand object references and aliasing
+
+Differentiate mutation and reassignment
+
+Explain mutable and immutable objects
+
+Understand namespaces and LEGB
+
+Explain reference counting and garbage collection
+
+Complete essential independent coding exercises
+
+Score at least 8/10 in the assessment
+
+
+
+Lesson 1.5 — Constants, Variable Annotations, Deletion & Variable Lifetime
+ADHI | Module 1 — Variables and Identifiers
+
+This is our final conceptual lesson in the variables module. After this, we will conduct a comprehensive assessment before beginning Python data types.
+
+All diagrams are copyable and GitHub-compatible.
+1. Learning scope
+Subtopic	Priority
+Constants and naming conventions	DO NOW
+Literals	DO NOW
+Symbolic constants	DO NOW
+Variable annotations	DO NOW
+Type hints	DO NOW
+Runtime type checking	DO NOW
+Deleting variables using del	DO NOW
+Variable scope and lifetime	DO NOW
+Local and global variables	DO NOW
+Variable shadowing	DO NOW
+NameError and UnboundLocalError	DO NOW
+typing.Final	DO NOW
+Static type-checking tools	DO LATER
+Advanced generics and type annotations	DO LATER
+Environment-based configuration	DO LATER — Projects
+
+Prerequisites: Variables, identifiers, object references, assignment, mutability and namespaces.
+
+2. Constants in Python
+Definition
+A constant is a named value that is intended to remain unchanged during program execution.
+
+For example, a program calculating the area of a circle requires the mathematical constant π.
+PI = 3.14159radius = 5area = PI * radius ** 2print(area)
+
+
+
+Output:
+78.53975
+
+
+Variable vs constant
+Program Data
+|
++-- Variables
+|   |
+|   +-- Values intended to change
+|   +-- Examples:
+|       age
+|       salary
+|       total_marks
+|
++-- Constants
+    |
+    +-- Values intended to remain unchanged
+    +-- Examples:
+        PI
+        MAX_ATTEMPTS
+        SECONDS_PER_MINUTE
+
+
+Unlike some programming languages, Python does not provide a general-purpose keyword that makes an ordinary variable binding permanently constant.
+Constant naming convention
+According to PEP 8, constants are generally written using uppercase letters, with underscores separating words.
+PI = 3.14159MAX_ATTEMPTS = 3SECONDS_PER_MINUTE = 60MINIMUM_AGE = 18MAX_FILE_SIZE = 1024
+
+
+
+This is a convention, not a runtime restriction.
+PI = 3.14159PI = 10print(PI)
+
+
+
+Output:
+10
+
+
+Python permits this reassignment, even though it violates the intended meaning of the constant.
+
+3. Why constants are important
+Consider this program:
+salary = 50000tax = salary * 0.10final_salary = salary - tax
+
+
+
+The value 0.10 is embedded directly in the calculation. A number used without clear explanation like this is sometimes called a magic number.
+
+A better approach is:
+TAX_RATE = 0.10salary = 50000tax = salary * TAX_RATEfinal_salary = salary - tax
+
+
+
+Benefits include readability, maintainability, easier configuration changes and fewer repeated unexplained values.
+Practical architecture
+Application
+|
++-- Configuration constants
+|   +-- TAX_RATE
+|   +-- MAX_ATTEMPTS
+|   +-- TIMEOUT
+|
++-- Program variables
+|   +-- salary
+|   +-- attempts
+|   +-- elapsed_time
+|
++-- Business logic
+    +-- Uses variables and constants
+    +-- Produces results
+
+
+
+4. Literals in Python
+Definition
+A literal is a notation in source code representing a value directly.
+age = 21name = "Python"price = 99.5
+
+
+
+Here:
+Identifier	Literal
+age	21
+name	"Python"
+price	99.5
+
+Classification
+Python Literal Forms
+|
++-- Numeric literals
+|   +-- Integer: 100
+|   +-- Floating-point: 3.14
+|   +-- Imaginary: 4j
+|
++-- String literals
+|   +-- "Python"
+|   +-- 'Hello'
+|
++-- Bytes literals
+|   +-- b"Hello"
+|
++-- Boolean values
+|   +-- True
+|   +-- False
+|
++-- Special values
+|   +-- None
+|   +-- ...
+|
++-- Container displays
+    +-- List: [1, 2, 3]
+    +-- Dictionary: {"a": 1}
+    +-- Set: {1, 2, 3}
+    +-- Tuple expression: (1, 2, 3)
+
+
+Strictly speaking, Python's grammar distinguishes container displays and certain expressions from lexical literals. Beginner textbooks often group them together as literal forms.
+Literal vs variable vs symbolic constant
+PI = 3.14159radius = 5
+
+
+
+PI          --> Constant name by convention
+
+3.14159     --> Floating-point literal
+
+radius      --> Variable name
+
+5           --> Integer literal
+
+
+All these data types and their representations will be studied individually in Module 2.
+
+5. Constants and immutability are different
+This distinction is important.
+MAX_MARKS = 100MAX_MARKS = 200
+
+
+
+Integers are immutable objects, but the name MAX_MARKS can still be rebound.
+Before reassignment:
+
+MAX_MARKS -------> Integer object: 100
+
+
+After reassignment:
+
+MAX_MARKS -------> Integer object: 200
+
+
+The integer 100 was not modified.
+The name was rebound.
+
+
+Constant	Immutable object
+Describes the intended behaviour of a name	Describes the behaviour of an object
+Intended not to be reassigned	Cannot have its value modified in place
+Usually enforced through convention or static checking	Enforced by the object's implementation
+Example: MAX_MARKS	Example: integer 100
+
+A constant name can even refer to a mutable object.
+SUPPORTED_LANGUAGES = ["Python", "Java"]SUPPORTED_LANGUAGES.append("C++")print(SUPPORTED_LANGUAGES)
+
+
+
+Output:
+['Python', 'Java', 'C++']
+
+
+Uppercase naming does not make the list immutable.
+
+If the collection should not support adding or replacing elements, a tuple may be more appropriate:
+SUPPORTED_LANGUAGES = ("Python", "Java")
+
+
+
+
+6. Variable annotations
+Python supports specifying the intended type of a variable using annotations.
+Syntax
+variable_name: type = value
+
+
+
+Examples:
+age: int = 21salary: float = 25000.0name: str = "Adhi"is_employed: bool = False
+
+
+
+Syntax breakdown
+age : int = 21
+ |     |     |
+ |     |     +-- Assigned value
+ |     |
+ |     +-------- Type annotation
+ |
+ +-------------- Variable name
+
+
+Annotations improve documentation, editor assistance and static type analysis.
+Without annotations
+age = 21name = "Adhi"
+
+
+
+With annotations
+age: int = 21name: str = "Adhi"
+
+
+
+Both are valid Python programs.
+
+7. Do annotations enforce data types?
+No. Ordinary Python type annotations do not automatically enforce types at runtime.
+
+Consider:
+age: int = 21age = "Twenty-one"print(age)print(type(age))
+
+
+
+Output:
+Twenty-one
+<class 'str'>
+
+
+Python executes this program normally, although a static type checker may report an error.
+Internal working
+Source code:
+
+age: int = 21
+       |
+       v
+Type annotation describes
+the intended type.
+       |
+       v
+Python binds age to integer 21.
+
+
+Later:
+
+age = "Twenty-one"
+       |
+       v
+Python binds age to a string.
+       |
+       v
+No automatic runtime type enforcement.
+
+
+Python remains dynamically typed even when annotations are used.
+
+8. Annotation without initialization
+Python allows a variable annotation without an assigned value.
+age: int
+
+
+
+However, this statement does not bind age to an actual value.
+
+In a fresh module:
+age: intprint(age)
+
+
+
+Output:
+NameError: name 'age' is not defined
+
+
+Comparison
+Statement	Annotation	Value assigned
+age = 21	No	Yes
+age: int	Yes	No
+age: int = 21	Yes	Yes
+age = None	No	Yes — None
+
+age: int
+    |
+    +-- Intended type specified
+    +-- No object bound to age
+
+
+age: int = 21
+    |
+    +-- Intended type specified
+    +-- age refers to integer 21
+
+
+
+9. Type hints for collections
+Modern Python supports describing the expected element types inside collections.
+Lists
+marks: list[int] = [85, 90, 95]
+
+
+
+Dictionaries
+student_marks: dict[str, int] = {    "Python": 90,    "DSA": 85}
+
+
+
+Tuples
+coordinates: tuple[int, int] = (10, 20)
+
+
+
+Sets
+unique_ids: set[int] = {101, 102, 103}
+
+
+
+Multiple possible types
+value: int | float = 10value = 3.14
+
+
+
+Optional values
+student_name: str | None = None
+
+
+
+This indicates that student_name is intended to contain either a string or None.
+student_name
+     |
+     +-- Allowed by annotation: str
+     |   +-- "Adhi"
+     |
+     +-- Allowed by annotation: None
+         +-- None
+
+
+These examples use modern annotation syntax. Built-in collection generics such as list[int] are supported from Python 3.9, and the union syntax int | float from Python 3.10.
+
+We will explore advanced annotations when studying functions, OOP and software engineering.
+
+10. Creating constants using Final
+Python's typing module provides Final, which tells static type checkers that a name should not be reassigned.
+from typing import FinalPI: Final[float] = 3.14159MAX_ATTEMPTS: Final[int] = 3
+
+
+
+If you write:
+MAX_ATTEMPTS = 10
+
+
+
+A suitable static type checker can report an error.
+
+However, Python itself does not prevent the reassignment at runtime.
+Comparison
+Technique	Communicates intention	Static checking	Runtime enforcement
+PI = 3.14	Yes, naming convention	Not inherently	No
+PI: float = 3.14	Yes, type intention	Type compatibility	No
+PI: Final[float] = 3.14	Yes, constant intention	Reassignment detection	No
+
+Final also does not make a mutable object immutable.
+
+11. Static type checking vs runtime type checking
+Static type checking
+Analyzes your source code for potential type-related problems without needing to execute the relevant program logic.
+
+Examples of tools are mypy and Pyright.
+Runtime type checking
+Checks an object's type during execution.
+age = 21if isinstance(age, int):    print("Valid integer")else:    print("Invalid type")
+
+
+
+Comparison diagram
+Python Source Code
+       |
+       +---------------------------+
+       |                           |
+       v                           v
+Static Type Checker          Python Runtime
+       |                           |
+Analyzes annotations         Executes program
+       |                           |
+Reports potential            Checks types when
+type inconsistencies         operations require it
+       |                           |
+mypy / Pyright               isinstance(), TypeError
+
+
+Professional software often uses both approaches, particularly when working with APIs, user inputs, configuration and data-processing pipelines.
+
+12. Deleting variables using del
+The del statement can remove a name binding.
+Syntax
+del variable_name
+
+
+
+Example
+x = 100print(x)del xprint(x)
+
+
+
+Output:
+100
+NameError: name 'x' is not defined
+
+
+Internal working
+Before del x:
+
+Namespace
++----------------+
+| x ------------+----> Object: 100
++----------------+
+
+
+After del x:
+
+Namespace
++----------------+
+|                |
++----------------+
+
+The name x no longer exists.
+
+
+Deleting a name does not necessarily destroy the corresponding object.
+
+13. Deleting variables with shared references
+a = [10, 20, 30]b = adel aprint(b)
+
+
+
+Output:
+[10, 20, 30]
+
+
+Reference diagram
+Before del a:
+
+a --------+
+          +-------> [10, 20, 30]
+b --------+
+
+
+After del a:
+
+b ----------------> [10, 20, 30]
+
+The list object remains accessible
+through the name b.
+
+
+Deleting the name a does not remove the list while other references keep it alive.
+
+This is directly connected to the reference counting and garbage collection concepts we covered in Lesson 1.4.
+Deleting multiple names
+a = 10b = 20c = 30del a, b, c
+
+
+
+All three bindings are removed from the relevant namespace.
+
+14. Deletion vs assignment to None
+These operations are not equivalent.
+Assignment to None
+x = 100x = Noneprint(x)
+
+
+
+Output:
+None
+
+
+Deletion
+x = 100del xprint(x)
+
+
+
+Output:
+NameError: name 'x' is not defined
+
+
+Diagram
+Operation 1: x = None
+
+x -----------> None object
+
+Name exists: YES
+
+
+Operation 2: del x
+
+x no longer exists in the namespace.
+
+Name exists: NO
+
+
+x = None	del x
+Rebinds the name	Removes the binding
+Name remains defined	Name may become undefined
+Object is accessible as None	Subsequent lookup may raise NameError
+Useful for representing missing values	Useful for removing unwanted bindings
+
+
+15. Deleting collection elements
+del can also remove elements from mutable collections.
+List
+numbers = [10, 20, 30, 40]del numbers[1]print(numbers)
+
+
+
+Output:
+[10, 30, 40]
+
+
+Dictionary
+student = {    "name": "Adhi",    "marks": 90}del student["marks"]print(student)
+
+
+
+Output:
+{'name': 'Adhi'}
+
+
+Deleting a list slice
+numbers = [10, 20, 30, 40, 50]del numbers[1:4]print(numbers)
+
+
+
+Output:
+[10, 50]
+
+
+Detailed list and dictionary deletion operations will be covered in their respective data structure lessons.
+
+16. Variable scope
+Definition
+Scope determines the region of a program in which a name can be accessed directly.
+
+The four ordinary name lookup categories in Python are:
+Python Variable Scope
+|
++-- Local (L)
+|   +-- Inside the current function
+|
++-- Enclosing (E)
+|   +-- Inside enclosing functions
+|
++-- Global (G)
+|   +-- Current module
+|
++-- Built-in (B)
+    +-- Python built-in names
+
+
+This gives us the LEGB rule.
+
+17. Local variables
+A variable bound inside a function is normally local to that function.
+def display():    message = "Hello Python"    print(message)display()
+
+
+
+Output:
+Hello Python
+
+
+Trying to access that local variable outside the function:
+print(message)
+
+
+
+Produces a NameError, assuming no separate global name message exists.
+Diagram
+Module Namespace
+|
++-- display()
+    |
+    +-- Local Namespace
+        |
+        +-- message -> "Hello Python"
+
+
+Outside display():
+
+message is not directly accessible.
+
+
+
+18. Global variables
+A name defined at the module level is generally called a global variable.
+salary = 25000def display():    print(salary)display()
+
+
+
+Output:
+25000
+
+
+The function can read the global variable when there is no conflicting local binding.
+Diagram
+Global Namespace
+|
++-- salary -> 25000
+|
++-- display()
+    |
+    +-- Search local namespace
+    |   +-- salary not found
+    |
+    +-- Search global namespace
+        +-- salary found: 25000
+
+
+A global variable is global to its module, not automatically to every Python module.
+
+19. Variable shadowing
+Variable shadowing occurs when a name in an inner scope hides a name with the same spelling in an outer scope.
+x = 100def calculate():    x = 200    print(x)calculate()print(x)
+
+
+
+Output:
+200
+100
+
+
+Internal representation
+Global Namespace
++----------------+
+| x ---> 100     |
++----------------+
+
+Local Namespace: calculate()
++----------------+
+| x ---> 200     |
++----------------+
+
+Inside calculate():
+    x resolves to 200
+
+Outside calculate():
+    x resolves to 100
+
+
+These are separate name bindings.
+
+20. The global keyword
+The global keyword tells Python that a name in the current code block refers to the module-level binding.
+count = 0def increment():    global count    count = count + 1increment()increment()print(count)
+
+
+
+Output:
+2
+
+
+Working diagram
+Global Namespace
+|
++-- count = 0
+|
++-- increment()
+    |
+    +-- global count
+    |
+    +-- Rebind global count to count + 1
+
+
+First call:  count = 1
+Second call: count = 2
+
+
+Professional recommendation
+Avoid unnecessary mutable global state because it can make programs harder to test, debug and maintain.
+
+A function receiving values and returning results is often preferable.
+def increment(count):    return count + 1count = 0count = increment(count)count = increment(count)print(count)
+
+
+
+This approach makes the function's inputs and outputs explicit.
+
+21. Enclosing scope and nonlocal
+The nonlocal keyword allows a nested function to rebind a name from an enclosing function scope.
+def outer():    count = 0    def inner():        nonlocal count        count = count + 1    inner()    inner()    print(count)outer()
+
+
+
+Output:
+2
+
+
+Global Namespace
+|
++-- outer()
+    |
+    +-- count = 0
+    |
+    +-- inner()
+        |
+        +-- nonlocal count
+        |
+        +-- Updates outer's count
+
+
+Priority: DO LATER in depth. Nested functions, closures and advanced scope behaviour will be revisited during the functions module.
+
+22. Variable lifetime
+Variable scope and lifetime are related but different.
+Scope	Lifetime
+Where a name can be accessed	How long a binding or object remains available
+Concerns visibility	Concerns existence over time
+Determined by program structure and lookup rules	Depends on execution and object references
+
+Local variable example
+def calculate():    total = 100    return totalresult = calculate()print(result)
+
+
+
+Output:
+100
+
+
+Lifecycle diagram
+Program begins
+      |
+      v
+Call calculate()
+      |
+      v
+Function execution frame created
+      |
+      v
+total is bound to integer 100
+      |
+      v
+Function returns the object
+      |
+      v
+result refers to integer 100
+      |
+      v
+Function call finishes
+      |
+      v
+Object remains accessible through result
+
+
+The local name total is not ordinarily accessible outside the function, but the returned object can continue to exist.
+
+This is why variable binding lifetime and object lifetime must not be confused.
+
+23. Common variable-related errors
+A. NameError
+Occurs when Python cannot resolve a requested name.
+print(score)
+
+
+
+If score is undefined:
+NameError: name 'score' is not defined
+
+
+B. UnboundLocalError
+Occurs when a local variable is referenced before it has been bound to a value.
+x = 10def update():    print(x)    x = 20update()
+
+
+
+This raises UnboundLocalError.
+
+Why? Python determines that x is local to update() because it is assigned inside the function, unless a declaration such as global or nonlocal changes that behaviour.
+Function: update()
+|
++-- Python identifies assignment to x
+|
++-- x is treated as a local name
+|
++-- print(x)
+|   |
+|   +-- Local x has no assigned value yet
+|
++-- UnboundLocalError
+
+
+UnboundLocalError is a subclass of NameError.
+C. TypeError
+Occurs when an operation is incompatible with an object's type or other applicable type-related requirements.
+age = 21print(age + " years")
+
+
+
+Error:
+TypeError
+
+
+One appropriate correction is:
+print(str(age) + " years")
+
+
+
+D. ValueError
+Can occur when an operation receives a suitable type of argument but an inappropriate value.
+age = int("Python")
+
+
+
+Error:
+ValueError
+
+
+The string cannot be interpreted as an integer.
+Error classification
+Variable and Type Errors
+|
++-- NameError
+|   +-- Name cannot be resolved
+|   |
+|   +-- UnboundLocalError
+|       +-- Local name used before binding
+|
++-- TypeError
+|   +-- Incompatible type or operation
+|
++-- ValueError
+    +-- Inappropriate value
+
+
+
+24. Practical applications
+A. DSA — Algorithm state
+numbers: list[int] = [10, 20, 30, 40]total: int = 0count: int = 0for number in numbers:    total += number    count += 1print(total / count)
+
+
+
+Output:
+25.0
+
+
+Time complexity: O(n).
+
+Auxiliary space: O(1), under standard fixed-size arithmetic assumptions.
+
+An empty input would require additional handling to avoid division by zero.
+B. Software engineering — Configuration
+from typing import FinalMAX_LOGIN_ATTEMPTS: Final[int] = 3REQUEST_TIMEOUT: Final[int] = 30failed_attempts: int = 0is_authenticated: bool = False
+
+
+
+C. AI/ML — Model hyperparameters
+from typing import FinalLEARNING_RATE: Final[float] = 0.001BATCH_SIZE: Final[int] = 32EPOCHS: Final[int] = 100current_epoch: int = 0training_loss: float = 0.0
+
+
+
+Machine Learning Training
+|
++-- Configuration
+|   +-- LEARNING_RATE
+|   +-- BATCH_SIZE
+|   +-- EPOCHS
+|
++-- Changing Training State
+    +-- current_epoch
+    +-- training_loss
+    +-- model parameters
+
+
+Separating configuration from changing program state makes experiments easier to understand and reproduce.
+
+25. Common mistakes and best practices
+Mistake	Best practice
+Assuming uppercase names enforce constants	Understand that uppercase is a convention
+Assuming Final enforces immutability	Use it for static reassignment checking
+Assuming type hints enforce runtime types	Validate explicitly where required
+Using an annotated but uninitialized variable	Bind a value before accessing it
+Excessive global variables	Prefer function parameters and return values
+Assuming del destroys an object	Understand references and object lifetime
+Confusing scope with lifetime	Distinguish visibility from existence
+Using unexplained magic numbers	Use meaningful named constants
+Reusing built-in names	Choose non-conflicting identifiers
+
+
+26. GitHub-ready revision notes
+CONSTANTS, ANNOTATIONS, SCOPE AND LIFETIME
+=========================================
+
+1. CONSTANTS
+   Constants are names intended to remain
+   unchanged during program execution.
+
+   PI = 3.14159
+   MAX_ATTEMPTS = 3
+
+   Uppercase naming is a convention,
+   not runtime enforcement.
+
+2. LITERALS
+   Direct representations of values.
+
+   10          Integer
+   3.14        Floating-point
+   "Python"    String
+   True        Boolean
+
+3. VARIABLE ANNOTATIONS
+   Specify intended data types.
+
+   age: int = 21
+   name: str = "Adhi"
+
+   Annotations do not automatically
+   enforce runtime types.
+
+4. FINAL
+   from typing import Final
+
+   PI: Final[float] = 3.14
+
+   Static type checkers can detect
+   reassignment of Final names.
+
+5. DELETION
+   del variable
+
+   Removes a name binding.
+   Does not necessarily destroy the object.
+
+6. NONE VS DEL
+
+   x = None  -> Name exists.
+   del x     -> Binding is removed.
+
+7. SCOPE
+
+   Local
+      |
+      v
+   Enclosing
+      |
+      v
+   Global
+      |
+      v
+   Built-in
+
+   This is the LEGB lookup rule.
+
+8. VARIABLE LIFETIME
+   Concerns how long bindings and objects
+   remain available.
+
+9. SHADOWING
+   An inner name hides an outer name
+   with the same spelling.
+
+10. ERRORS
+
+   NameError:
+   Name cannot be resolved.
+
+   UnboundLocalError:
+   Local variable accessed before binding.
+
+   TypeError:
+   Incompatible operation or type.
+
+   ValueError:
+   Inappropriate argument value.
+
+KEY PRINCIPLES
+-----------------------------------------
+- Constants are not automatically immutable.
+- Annotations do not enforce runtime types.
+- Assignment is not copying.
+- Deletion is not necessarily destruction.
+- Scope is not lifetime.
+- Prefer explicit inputs and outputs
+  over unnecessary global state.
+
+
+
+27. Independent coding exercises
+Beginner to advanced
+No.	Level	Exercise
+1	Beginner	Create five meaningful constants for a banking application.
+2	Beginner	Calculate the circumference and area of a circle using a constant PI.
+3	Beginner	Create annotated variables of five different data types.
+4	Beginner	Demonstrate the difference between assigning None and deleting a name.
+5	Beginner	Demonstrate that type hints do not enforce types at runtime.
+6	Intermediate	Write a program demonstrating local and global variables.
+7	Intermediate	Create a function that increments a global counter.
+8	Intermediate	Rewrite exercise 7 without using global state.
+9	Intermediate	Create two names referring to a list, delete one and access the other.
+10	Intermediate	Demonstrate variable shadowing inside a function.
+11	Applied	Build a salary calculator using named tax and allowance constants.
+12	Applied	Create an ML configuration using annotated hyperparameters and Final.
+13	Advanced	Demonstrate UnboundLocalError and correct it in two different ways.
+14	Advanced	Create a nested counter function using nonlocal.
+
+Solutions are intentionally withheld.
+
+28. Output-based competency assessment
+Lesson 1.5 competency test
+0/10 answered · Passing target: 8/10Question 1
+PI = 3.14
+PI = 10
+print(PI)
+
+Predict the output.
+
+
+
+Question 2
+x: int = 10
+x = 'Python'
+print(type(x))
+
+Predict the output.
+
+
+
+Question 3
+x: int
+print(x)
+
+Assuming x is undefined, identify the error.
+
+
+
+Question 4
+a = [1, 2, 3]
+b = a
+del a
+print(b)
+
+Predict the output.
+
+
+
+Question 5
+x = 10
+x = None
+print(x)
+
+Predict the output.
+
+
+
+Question 6
+x = 100
+
+def show():
+    x = 200
+    print(x)
+
+show()
+print(x)
+
+Predict both outputs.
+
+
+
+Question 7
+x = 10
+
+def update():
+    global x
+    x = 20
+
+update()
+print(x)
+
+Predict the output.
+
+
+
+Question 8
+x = 10
+
+def update():
+    print(x)
+    x = 20
+
+update()
+
+Identify the error and explain why.
+
+
+
+Question 9
+numbers = [10, 20, 30, 40]
+del numbers[1]
+print(numbers)
+
+Predict the output.
+
+
+
+Question 10
+from typing import Final
+X: Final[int] = 10
+X = 20
+print(X)
+
+What happens at runtime? What might a static type checker report?
+
+
+Submit competency test
+29. Interview question bank
+No.	Question	Difficulty
+1	What is a constant in Python?	Basic
+2	Does Python support enforced constant variables?	Basic
+3	What is a literal?	Basic
+4	What is a magic number?	Basic
+5	What is a variable annotation?	Basic
+6	Do type hints enforce types at runtime?	Essential
+7	What is typing.Final?	Intermediate
+8	What is static type checking?	Intermediate
+9	What does the del statement do?	Essential
+10	Does del immediately destroy an object?	Essential
+11	Differentiate del x and x = None.	Essential
+12	What is variable scope?	Essential
+13	What is variable lifetime?	Essential
+14	Explain the LEGB rule.	Essential
+15	What is variable shadowing?	Intermediate
+16	Differentiate global and nonlocal.	Intermediate
+17	Why should unnecessary global variables be avoided?	Intermediate
+18	Differentiate NameError and UnboundLocalError.	Intermediate
+19	Differentiate TypeError and ValueError.	Essential
+20	Differentiate constants and immutable objects.	Essential
+
+
+30. Learning resources
+Resource	Purpose
+PEP 8	Constant naming conventions
+PEP 526	Variable annotations
+PEP 591	Final qualifier
+Python typing documentation	Type hints
+Python simple statements	Assignment and deletion
+Python execution model	Scope and name resolution
+Python built-in exceptions	Error classification
+mypy documentation	Static type checking — later
+
+These are original explanations supported by standard Python concepts. I have not inspected the corresponding chapters of your textbook for this lesson.
+
+31. Module 1 — Overall progress
+Python Variables & Identifiers
+Conceptual lessons covered
+5/5
+
+
+Independent mastery verified
+Pending
+
+
+1.1 — Variable fundamentals
+Covered
+1.2 — Identifiers, keywords and naming
+Covered
+1.3 — Assignment, unpacking and swapping
+Covered
+1.4 — Objects, identity and memory
+Covered
+1.5 — Constants, annotations and lifetime
+Covered
+
+1.6 — Comprehensive competency assessment
+Next
+
+Next — Lesson 1.6: Variables comprehensive assessment
+The assessment will include conceptual recall, output prediction, error identification, debugging, object-reference diagrams, independent coding, practical applications and interview questions.
+
+After that, we will begin:
+MODULE 2: PYTHON DATA TYPES
+|
++-- Classification of data types
+|
++-- Numeric types
+|   +-- int
+|   +-- float
+|   +-- complex
+|
++-- Boolean type
+|
++-- Sequence types
+|   +-- str
+|   +-- list
+|   +-- tuple
+|   +-- range
+|
++-- Mapping type
+|   +-- dict
+|
++-- Set types
+|   +-- set
+|   +-- frozenset
+|
++-- Binary types
+|   +-- bytes
+|   +-- bytearray
+|   +-- memoryview
+|
++-- NoneType
+|
++-- Type conversion
+|
++-- Mutability and hashability
+|
++-- Shallow copy and deep copy
+
+
+Important: We have completed the conceptual coverage of variables, but you have not yet demonstrated independent competency. Our next step is assessment, not another theory lesson.
