@@ -1,0 +1,46 @@
+Points to Remember
+
+A string represents a group of characters.
+
+We can create strings by assigning a group of characters to a variable.
+
+There is no difference between single quotes and double quotes while writing the strings
+
+Triple deuble quotes or triple single quotes are useful to extend the string beyond several lines
+
+The len() function gives the length or number of characters in a string
+
+indexing and slicing are the two ways to access elements or characters of a string
+
+Index is an integer that represents the position number of the element in the string. It written in the form of str[i].
+
+Sacing represents a part or piece of the string. It is written in the form of strįstart: мор: stepsize)
+
+Concatenation of strings can be done using operator or join() method.
+
+The in' and 'not in' operators are used to check if a sub string is found in the main ring or not. They return Boolean value, Le. either True or False
+
+Relational operators like >, >, <,< or can be used to compare two strings.
+
+They return Boolean value, ie, either True or False.
+
+The rstripi), Istrip() and strip() methods are used to remove spaces from a string.
+
+
+The findi), rind(), index() and rindex() methods are useful to locate sub strings in string These methods return the location of the first occurrence of the sub string The method count) is useful to count the number of occurrences of a sub string ins
+
+main string
+
+Strings are immutable objects. Hence, their content cannot be modified A attempts to modify the content of a string will create a new string object
+
+in the memory.
+
+The replace() method is useful to replace a sub string in a string with another sub string
+
+The split() method is useful to brake a string into pieces.
+
+Python offers 4 methods: upper(), lower(), swapcase(), title() that are useful to change the case of a string
+
+The startswith() and endswith() methods are useful to check the beginning and ending parts of a string.
+
+Several string testing methods are available in Python which can be applied on characters also.
