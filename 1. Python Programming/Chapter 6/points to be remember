@@ -1,0 +1,27 @@
+Points to Remember
+
+Control statements are statements that control the flow of execution of statements so that they can be executed repeatedly and randomly.
+
+The if statement executes a group of statements depending upon whether a condition is True or False.
+
+The difference between a statement and loop is that the statement is executed only ence but a loop can be executed repeatedly. Python offers for and while loops for repeated execution.
+
+Indentation represents the spaces before a statement that identifies the statement as belonging to a block. The default indentation in Python is 4 spaces.
+
+The for loop is generally used to iterate over the elements of a sequence like a string. a list or tuple.
+
+It is possible to use 'else suite' along with loops.
+
+It is possible to write one loop inside another loop. Such loops are called 'nested loops
+
+An infinite loop is a loop that is executed forever. Using infinite loops in a program is not advisable.
+
+The break statement is useful to come out of a loop.
+
+The continue statement is useful to continue with the next repetition of a loop
+
+The pass statement does nothine and hence used to send execution to the mean statement.
+
+The assert statement is useful to check if a particular condition is fulfilled or not. the condition is not fulfilled then it will raise AssertionError Its general format assert expression, 'message'
+
+The return statement is used in a function to return some value from the function
