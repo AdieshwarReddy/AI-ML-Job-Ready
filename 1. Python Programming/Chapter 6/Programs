@@ -345,3 +345,523 @@ print(i) #display the element from list #add each element to sum
 sum+=1
 
 print('Sum= sum)
+
+
+
+Output:
+
+C:\>python Demo.py
+
+10
+
+20
+
+30
+
+
+
+Program 18: A Python program to display and sum of a list of numbers using while loop.
+
+#to find sum of a list of numbers using while - v2.0
+
+#take a list of numbers
+
+list [10,20,30,40,50]
+
+sum=0 #initially sum is zero 1=0 #take a variable
+
+while i <len (list):
+
+print(list[i])
+
+#display the element from list #add each element to sum
+
+1+=1
+
+sum+=list[1]
+
+print('Sum, sum)
+
+Output:
+
+Same as that of previous program.
+
+40
+
+50
+
+
+
+Sum= 150
+
+19.a Python program that displays stars in right angled triangle from using nested loops
+
+
+# to display stars in right angled triangular form
+8for i in range(1, 11):          # to display 10 rows
+    for j in range(1, i + 1):   # no. of stars = row number
+        print('*', end='')
+    print()                     # 
+
+
+Output :
+*
+**
+***
+****
+*****
+******
+*******
+********
+*********
+**********
+
+
+20.
+a Python program that displays stars in right angle triangle from using a single loop
+       
+
+rows = 10
+
+for i in range(1, rows + 1):
+    print('*' * i)
+
+Out put :
+*
+**
+***
+****
+*****
+******
+*******
+********
+*********
+**********
+
+
+
+Program 21
+
+Program Statement:
+A Python program to display the stars in an equilateral triangular form using a single for loop.
+
+# To display stars in equilateral triangular form
+n = 40
+for i in range(1, 11):
+    print(' ' * n, end='')    # Repeat space for n times
+    print('* ' * (i))         # Repeat star for i times
+    n -= 1
+
+
+Output :
+                                        * 
+                                       * * 
+                                      * * * 
+                                     * * * * 
+                                    * * * * * 
+                                   * * * * * * 
+                                  * * * * * * * 
+                                 * * * * * * * * 
+                                * * * * * * * * * 
+                               * * * * * * * * * *
+
+
+Program 22
+
+Program Statement:
+A Python program to display numbers from 1 to 100 (multiplication table grid) in 10 rows and 10 columns in a proper format.
+
+# Displaying numbers from 1 to 100 in 10 rows and 10 cols
+for x in range(1, 11):
+    for y in range(1, 11):
+        print('{:8}'.format(x * y), end='')  # Each column size is 8
+    print()
+
+
+Output :
+
+       1       2       3       4       5       6       7       8       9      10
+       2       4       6       8      10      12      14      16      18      20
+       3       6       9      12      15      18      21      24      27      30
+       4       8      12      16      20      24      28      32      36      40
+       5      10      15      20      25      30      35      40      45      50
+       6      12      18      24      30      36      42      48      54      60
+       7      14      21      28      35      42      49      56      63      70
+       8      16      24      32      40      48      56      64      72      80
+       9      18      27      36      45      54      63      72      81      90
+      10      20      30      40      50      60      70      80      90     100
+
+
+Program Statement:
+23.A Python program to search for an element in a list of elements using a for-else loop and break statement.
+
+# Searching for an element in a list
+group1 = [1, 2, 3, 4, 5]  # Take a list of elements
+search = int(input('Enter element to search: '))
+
+for element in group1:
+    if search == element:
+        print('Element found in group1')
+        break  # Come out of for loop
+else:
+    print('Element not found in group1')  # This is else suite
+
+
+Output :
+C:\>python Demo.py
+Enter element to search: 4
+Element found in group1
+
+C:\>python Demo.py
+Enter element to search: 6
+Element not found in group1
+
+
+Program 24
+
+Program Statement:
+A Python program to display numbers from 10 to 6 and break the loop when the number about to display is 5.
+
+# Using break to come out of while loop
+x = 10
+while x >= 1:
+    print('x =', x)
+    x -= 1
+    if x == 5:  # If x is 5 then come out from while loop
+        break
+print("Out of loop")
+
+Output:
+
+C:\>python Demo.py
+x = 10
+x = 9
+x = 8
+x = 7
+x = 6
+Out of loop
+
+
+
+Program 25
+
+Program Statement:
+A Python program to display numbers from 1 to 5 using the continue statement.
+
+# Using continue to execute next iteration of while loop
+x = 0
+while x < 10:
+    x += 1
+    if x > 5:  # If x > 5 then continue next iteration
+        continue
+    print('x =', x)
+print("Out of loop")
+
+
+Output :
+C:\>python Demo.py
+x = 1
+x = 2
+x = 3
+x = 4
+x = 5
+Out of loop
+
+
+
+Program 26
+
+Program Statement:
+A program to know that pass does nothing.
+
+# Using pass to do nothing
+x = 0
+while x < 10:
+    x += 1
+    if x > 5:  # If x > 5 then do nothing
+        pass
+    print('x =', x)
+print("Out of loop")
+
+
+Output:
+C:\>python Demo.py
+x = 1
+x = 2
+x = 3
+x = 4
+x = 5
+x = 6
+x = 7
+x = 8
+x = 9
+x = 10
+Out of loop
+
+
+
+Program 27
+
+Program Statement:
+A Python program to retrieve only negative numbers from a list of numbers using pass.
+
+
+# Retrieving only negative numbers from a list
+num = [1, 2, 3, -4, -5, -6, -7, 8, 9]
+
+for i in num:
+    if i > 0:
+        pass  # We are not interested
+    else:
+        print(i)  # This is what we need
+
+Output :
+
+C:\>python Demo.py
+-4
+-5
+-6
+-7
+
+
+Program 28
+
+Program Statement:
+A program to assert that the user enters a number greater than zero.
+# Understanding assert statement
+x = int(input('Enter a number greater than 0: '))
+assert x > 0, "Wrong input entered"
+print('U entered:', x)
+
+
+Output :
+C:\>python Demo.py
+Enter a number greater than 0: 5
+U entered: 5
+
+C:\>python Demo.py
+Enter a number greater than 0: -2
+Traceback (most recent call last):
+  File "Demo.py", line 3, in <module>
+    assert x > 0, "Wrong input entered"
+AssertionError: Wrong input entered
+
+
+Program 29
+
+Program Statement:
+A Python program to handle the AssertionError exception that is given by the assert statement.
+
+# To handle AssertionError raised by assert
+x = int(input('Enter a number greater than 0: '))
+try:
+    assert (x > 0)  # Exception may occur here
+    print('U entered:', x)
+except AssertionError:
+    print("Wrong input entered")  # This is executed in case of exception
+
+Output:
+C:\>python Demo.py
+Enter a number greater than 0: -5
+Wrong input entered
+
+
+Program 30
+
+Program Statement:
+A function to find the sum of two numbers.
+Python Program:
+python
+# Function to find sum of two numbers
+def sum(a, b):
+    print('Sum =', a + b)
+
+# Call sum() and pass 10 and 15
+sum(10, 15)
+sum(1.5, 2.5)  # Call sum() and pass 1.5
+
+Output :
+
+C:\>python Demo.py
+Sum = 25
+Sum = 4.0
+
+
+Program 31
+
+Program Statement:
+A Python program to write a function that returns the result of the sum of two numbers.
+Python Program:
+python
+# Function to return sum of two numbers
+def sum(a, b):
+    return a + b  # Result is returned from here
+
+# Call sum() and pass 5 and 10
+res = sum(5, 10)  # Get the returned result into res
+print('The result is', res)
+
+Output :
+C:\>python Demo.py
+The result is 15
+
+
+
+Program 33
+
+Program Statement:
+Write a Python program to generate the Fibonacci number series.
+Python Program:
+python
+# Program to display Fibonacci series
+n = int(input('How many Fibonaccis? '))
+f1 = 0  # This is first Fibonacci no
+f2 = 1  # This is the second one
+c = 2   # Counts the no of Fibonaccis
+
+if n == 1:
+    print(f1)
+elif n == 2:
+    print(f1, '\n', f2, sep='')
+else:
+    print(f1, '\n', f2, sep='')
+    while c < n:
+        f = f1 + f2  # Add two Fibonaccis to get the new one
+        print(f)
+        f1, f2 = f2, f  # This is same as f1=f2, f2=f
+        c += 1  # Increment counter
+
+Output :
+C:\>python fibo.py
+How many Fibonaccis? 10
+0
+1
+1
+2
+3
+5
+8
+13
+21
+34
+
+
+
+
+Program Statement:
+Write a Python program to calculate the Sine value of a given angle in degrees by evaluating the Sine series.
+
+
+# Program to evaluate Sine series
+# Accept user input
+x, n = [int(i) for i in input("Enter angle value, no. of iterations: ").split(',')]
+
+# Convert the angle from degrees into radians
+r = (x * 3.14159) / 180
+
+# This becomes the first term
+t = r
+
+# Till now, find the sum
+sum = r
+
+# Display the iteration number and sum
+print('Iteration= %d\tSum= %f' % (1, sum))
+
+# Denominator for the second term
+i = 2
+
+# Repeat for 2nd to nth terms
+for j in range(2, n + 1):
+    t = (-1) * t * r * r / (i * (i + 1))  # Find the next term
+    sum = sum + t                          # Add it to sum
+    print('Iteration= %d\tSum= %f' % (j, sum))
+    i += 2  # Increase i value by 2 for denominator for next term
+
+
+
+Output:
+C:\>python sine.py
+Enter angle value, no. of iterations: 60, 10
+Iteration= 1	Sum= 1.047197
+Iteration= 2	Sum= 0.855800
+Iteration= 3	Sum= 0.866295
+Iteration= 4	Sum= 0.866021
+Iteration= 5	Sum= 0.866025
+Iteration= 6	Sum= 0.866025
+Iteration= 7	Sum= 0.866025
+Iteration= 8	Sum= 0.866025
+Iteration= 9	Sum= 0.866025
+Iteration= 10	Sum= 0.866025
+
+
+Program Statement:
+Write a Python program to find the Cosine value of a given angle in degrees by evaluating the Cosine series.
+
+
+# Program to evaluate Cosine series
+# Accept user input
+x, n = [int(i) for i in input("Enter angle value, no. of iterations: ").split(',')]
+
+# Convert the angle from degrees into radians
+r = (x * 3.14159) / 180
+
+# This becomes the first term
+t = 1
+
+# Till now, sum is 1 only
+sum = 1
+
+# Display the iteration number and sum
+print('Iteration= %d\tSum= %f' % (1, sum))
+
+# Denominator for the second term
+i = 1
+
+# Repeat for 2nd to nth terms
+for j in range(2, n + 1):
+    t = (-1) * t * r * r / (i * (i + 1))  # Find the next term
+    sum = sum + t                          # Add it to sum
+    print('Iteration= %d\tSum= %f' % (j, sum))
+    i += 2  # Increase i value by 2 for denominator for next term
+
+
+Output :
+C:\>python cos.py
+Enter angle value, no. of iterations: 60, 10
+Iteration= 1	Sum= 1.000000
+Iteration= 2	Sum= 0.451690
+Iteration= 3	Sum= 0.501797
+Iteration= 4	Sum= 0.499965
+Iteration= 5	Sum= 0.500001
+Iteration= 6	Sum= 0.500001
+Iteration= 7	Sum= 0.500001
+Iteration= 8	Sum= 0.500001
+Iteration= 9	Sum= 0.500001
+Iteration= 10	Sum= 0.500001
+
+
+
+Program 36
+
+Program Statement:
+Write a Python program to evaluate the exponential series (\(e^{x}\)).
+
+
+C:\>python eval.py
+Enter power of e, no. of iterations: 2, 15
+Iteration= 1	Sum= 1.000000
+Iteration= 2	Sum= 3.000000
+Iteration= 3	Sum= 5.000000
+Iteration= 4	Sum= 6.333333
+Iteration= 5	Sum= 7.000000
+Iteration= 6	Sum= 7.266667
+Iteration= 7	Sum= 7.355556
+Iteration= 8	Sum= 7.380952
+Iteration= 9	Sum= 7.387302
+Iteration= 10	Sum= 7.388713
+Iteration= 11	Sum= 7.388995
+Iteration= 12	Sum= 7.389046
+Iteration= 13	Sum= 7.389055
+Iteration= 14	Sum= 7.389056
+Iteration= 15	Sum= 7.389056
