@@ -1,0 +1,91 @@
+Chapter 7: Arrays in Python.
+
+Array
+
+Advantages of Arrays
+
+Creating an Array...
+
+Importing the Array Module
+
+Indexing and Slicing on Arrays.
+
+Processing the Arrays
+
+Types of Arrays...
+
+Working with Arrays using numpy
+
+Creating Arrays using array()
+
+Creating Arrays using linspace..
+
+Creating Arrays using logspace
+
+Creating Arrays using arange() Function
+
+Creating Arrays using zeros() and ones() Functions.
+
+Mathematical Operations on Arrays
+
+Comparing Arrays.
+
+Aliasing the Arrays
+
+Viewing and Copying Arrays...
+
+Slicing and Indexing in numpyArrays
+
+Dimensions of Arrays.
+
+Attributes of an Array
+
+The ndim Attribute.
+
+The shape Attribute.
+
+The size Attribute
+
+The itemsize Attribute
+
+The dtype Attribute
+
+The nbytes Attribute.
+
+The reshape() Method
+
+The flatten() Method..
+
+Working with Multi-dimensional Arrays
+
+The array() Function.
+
+The ones() and zeros() Functions.
+
+The eye() Function
+
+The reshape() Function
+
+Indexing in Multi-dimensional Arrays.
+
+Slicing the Multi-dimensional Arrays.
+
+Matrices in numpy.
+
+Getting Diagonal Elements of a Matrix
+
+Finding Maximum and Minimum Elements
+
+Finding Sum and Average of Elements
+
+Products of Elements
+
+Sorting the Matrix..
+
+Transpose of a Matrix
+
+Matrix Addition and Multiplication.
+
+Random Numbers.
+
+Points to Remember
