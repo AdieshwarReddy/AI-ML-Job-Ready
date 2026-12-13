@@ -1,0 +1,72 @@
+Points to Remember
+
+An array represents a group of elements of same data type
+
+Arrays are highly useful to store and process groups of elements easily
+
+Python arrays can increase or decrease their size in memory at rumime. Hence, so need to mention the array size at the time of creating it
+
+Arrays are of two types single dimensional arrays or ID arrays and muhi dimensional arrays, which can be 2D of 3D arrays.
+
+This
+
+Python offers only ID arrays. If we want to create multi-dimensional arrays, we need to use a separate package called numpy.
+
+Python's 'array' module is useful to create ID arrays.
+
+The simple way to create a ID array is: arrayname array(type code, (elements) where type code or 1' represents integer type array and for 'd' represents float type array
+
+An index represents the position number of an element in an array. Indexes are written inside square brackets. For example, xil represents ith element of the array
+
+A slice represents a piece of part of an array. To mention which part of the array we need, we can using slicing operation in the form: arrayname/start:stop: stride For example, x[1:5:2) represents a slice of the array 'x' starting from 1 element to 4 element in steps of 2.
+
+array' class offers several methods to process the arrays, for example: append(). insert(), index(), pop(), remove(), reverse() etc.
+
+the
+
+ID arrays in numpy can be created using functions like array(), linspace(), logspace(), arrange(), zeros() and ones()
+
+It is possible to perform mathematical operations like addition, subtraction,
+
+multiplication, division etc. on ID arrays.
+
+Functions like sin(), cos(), tan(), sqrt(), pow(), sum(), prod(), min(), max(), sort() are available in numpy to process the elements of ID arrays.
+
+Relational operators >, >, <, and logical functions logical_and(). logical_ori), logical not() are used to compare the elements of two arrays.
+
+Aliasing an array represents giving another name to the same array. For example, b a. Here we are giving alias name 'b' to the array 'a'. The elements of 'a' are not copied into 'b' Also, any modifications to 'a' will also reflect in 'b' and vice versa.
+
+Viewing an array represents copying the elements of an array into another array For example, ba viewi). This will create a view for the array 'a' and the view name is 'b'.
+
+Any mediations done to 'will also reflect in hand vice versa even though And bare two different arrays
+
+
+a Cong an array resta copying and creating an independent arty Fo example.bcopy This will create it's a copy of the array a'. Any modificanes dome to a' will not modify the array 'b' and vice versa
+
+The reshapell method is useful to change a ID arty into a 2D arty or 3D array Fu example of a na ID array, we can change its shape as 2D array with 3 rows and 2 enlumna, as a reshape(3,3)
+
+2. The flatten method is useful to change the 3D array or 3D array into Darts Fi example, if a is a 20 array, we can convert it into a ID array as a latten).
+
+The oneni) function creates an array and fills the elements with all is
+
+a The seros) function creates an array and fills the elements with all Os
+
+The eyel) function creates a 2D array and fills the elements in the diagonal with ta
+
+A matrix represents a group of elements arranged in rows and columns. If a natis has only I row, it is called a row matrix' If a matrix has only I column, then called a column matrix Row matrix and column matrices are nothing but ID array
+
+2 When a matrix has m rows and columns, it is called mx n' matrix This is an example for 2D array
+
+a in numpy, a matrix is a specialized 2D array that retains its 2D nature through operations.
+
+To create a matrix in numpy, we can use matrix object, as; matrix-name matria(20 array or string
+
+The prodi) method is useful to find products of elements row-wise and column-wise
+
+The sort function is useful to sort the elements in the rows or columns.
+
+To find the transpose of a matrix, we can use transpose() and getT() methods in numpy
+
+The operators/can be used on matrices to add, subtract or divide the matrices But, the operator performs matrix multiplication when used on two matrices.
+
+The rand() function of random' sub module in numpy can be used to genera random numbers.
