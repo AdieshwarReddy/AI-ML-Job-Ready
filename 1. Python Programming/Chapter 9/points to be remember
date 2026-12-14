@@ -1,0 +1,52 @@
+Points to Remember
+
+A function is similar to a program that consists of a group of statements which performs a task.
+
+Functions represent reusable code. Once a function is written, it can be used again and again.
+
+A function is defined in the form of: def functionname(paral, para2, ...).
+
+A function is executed only when it is called using its name.
+
+The return' statement is used inside the function body to return values out of the function. A function can return one or more values.
+
+In Python, functions are called using 'pass by object reference' where the object reference is sent to the function while calling the function.
+
+
+The parameters in the function definition are called formal argument. The values passed to the function at the time of calling the function are called actual arguments.
+
+The arguments passed to a function in the correct position and number are called positional arguments.
+
+The keyword arguments are arguments that identify the parameters by their names which are mentioned in the functional call
+
+A default argument is an argument that assumes a default value if a value is not provided in the function call for that argument.
+
+A variable length argument is an argument that can accept any number of values. The variable length argument is declared with a definition. symbol before it in the function
+
+A keyword variable length argument is an argument that can accept any number of values provided in the format of keys and values. The keyword variable length argument is declared with a 'symbol before it in the function definition.
+
+A local variable is a variable declared inside a function and whose scope is limited only to that function where it is declared.
+
+When a variable is declared above a function, it becomes global variable. Global variables are available to all the functions which are written after it.
+
+A function that calls itself is known as 'recursive function'. Recursion is useful to solve complex programs in fewer steps.
+
+A function without a name is called 'anonymous function' or lambda function'.
+
+The lambda functions are generally used with filter(), map() and reduce() functions.
+
+The filter() function is useful to extract elements from a sequence depending on the result of a function.
+
+The map() function is useful to perform some operation on each element of a sequence depending on a function.
+
+The reduce() function reduces a sequence of elements to a single value by processing the elements according to a function supplied.
+
+A module represents a group of classes, methods, functions and variables. There are several built-in modules in Python. Similar to those modules, we can also create and use our own modules.
+
+A decorator is a function that accepts a function as parameter and returns a function. Decorators are useful to perform some additional processing required by a function.
+
+Decorators can be applied to a function using @ symbol above the function definition.
+
+A generator is a function that returns a sequence of values or elements. To return elements from a generator, we have to use yield statement.
+
+The value of the special variable_name' indicates whether the programas un as an individual program or as a module. If the value of the variable _name_is main' then the program is run directly as a program or script; otherwise, it is run as a module from another program.
