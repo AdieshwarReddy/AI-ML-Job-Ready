@@ -1,0 +1,35 @@
+Points to Remember
+
+Procedure oriented approach is the methodology where programming is done using procedures and functions. This is followed by languages like C, Pascal and FORTRAN a Object oriented approach is the methodology where classes and objects. This is
+
+programming is done using followed in the languages like C++, Java and Python. Python programmers can write programs using procedure oriented approach (like G or object oriented approach (like Java) depending
+
+on their requirements. An object is anything that really exists in the world and can be distinguished from others.
+
+Every object has some behavior that is characterized by attributes and actions. Attributes are represented by variables and actions are performed by methods. So an object contains variables and methods.
+
+A function written inside a class is called method.
+
+A class is a model or blueprint for creating objects. A class also contains variables and methods.
+
+Objects are created from a class.
+
+An object does not exist without a class; however, a class can exist without any object.
+
+Encapsulation is a mechanism where the data (variables) and the code (methods) that act on the data will bind together.
+
+Class is an example for encapsulation since it contains data and code.
+
+Hiding unnecessary data and code from the user is called abstraction.
+
+To hide variables or methods, we should declare them as private members. This is done by writing two underscores before the names of the variable or method.
+
+Private members can be accessed using name mangling where the class name is used with single underscore before it and two underscores after it in the form of: instancename. Classname_variable or instancename. _Classname_method().
+
+Creating new classes from existing classes, so that new classes will acquire all the features of the existing classes is called Inheritance.
+
+In inheritance, the already existing class is called base class or super class. The newly created class is called sub class or derived class.
+
+Polymorphism represents the ability of an object or method to assume several different forms.
+
+The programming languages which follow all the five features of OOPS namely, classes and objects, encapsulation, abstraction, inheritance and polymorphism are called object oriented programming languages. For example, C++, Java and Python will come into this category.
