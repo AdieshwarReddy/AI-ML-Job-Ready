@@ -1,0 +1,25 @@
+Points to Remember
+
+A dictionary represents a group of elements arranged in the form of key-value pairs. In the dictionary, the first element is considered as 'key' and the immediate new element is taken as its 'value'.
+
+The key and value pairs should be written inside a dictionary by separating them with a colon (:). Each pair should be separated by a comma. All the key-value pairs of the dictionary should be written inside curly braces ().
+
+Indexing and slicing are not useful to access the elements of a dictionary.
+
+While inserting a new element or modifying the existing element, we can use the
+
+format: dict[key] = value.
+
+The keys of a dictionary should be unique and belong to immutable datatype. The value can be immutable or mutable.
+
+The get(k, v) method returns the value upon taking the key 'k'. If the key is not found in the dictionary, then it will return a default value 'v'.
+
+The update((k:v)) method stores the key 'k' and its value 'v' pair into an existing dictionary.
+
+The dict() method converts a list or tuple or zip object into a dictionary.
+
+The zip() method is useful to convert the sequences like lists into a zip class object.
+
+An ordered dictionary is a dictionary but it will keep the order of the elements.
+
+Ordered dictionaries are created using the OrderedDict() method of collections module.
