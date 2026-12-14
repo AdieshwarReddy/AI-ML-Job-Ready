@@ -1,0 +1,51 @@
+Chapter 9: Functions
+
+Difference between a Function and a Method
+
+Defining a Function
+
+Calling a Function
+
+Returning Results from a Function
+
+Returning Multiple Values from a Function
+
+Functions are First Class Objects.
+
+Pass by ObjectReference
+
+Formal and Actual Arguments
+
+Positional Arguments.
+
+Keyword Arguments.
+
+Default Arguments
+
+Variable Length Arguments
+
+Local and Global Variables.
+
+The Global Keyword.
+
+Passing a Group of Elements to a Function Recursive Functions
+
+Anonymous Functions or Lambdas
+
+Using Lambdas with filter() Function
+
+Using Lambdas with map() Function.
+
+Using Lambdas with reduce() Function
+
+Function Decorators
+
+Generators
+
+Structured Programming
+
+Creating our Own Modules in Python
+
+The Special Variable_name
+
+Points to Remember.
