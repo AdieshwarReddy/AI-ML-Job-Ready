@@ -1,0 +1,27 @@
+Chapter 14: Inheritance and Polymorphism
+
+Constructors in Inheritance
+
+Overriding Super Class Constructors and Methods.
+
+The super() Method...
+
+Types of Inheritance
+
+Single Inheritance
+
+Multiple Inheritance.
+
+Method Resolution Order (MRO).
+
+Polymorphism
+
+Duck Typing Philosophy of Python
+
+Operator Overloading.
+
+Method Overloading.
+
+Method Overriding...
+
+Points to Remember.
