@@ -1,0 +1,34 @@
+Points to Remember
+
+A sequence is a datatype that represents a group of elements. In Python, strings, lists, tuples and dictionaries are very important sequence datatypes.
+
+A list is similar to an array but a list can store different types of elements; whereas, an array can store only one type of elements.
+
+The elements of a list are written inside square braces [].
+
+It is possible to create a list using range() function. This returns an iterable object whose elements form a sequence. Another function to create a list is list() function.
+
+Any sequence (strings, lists, tuples, dictionaries) follow some operations like slicing, indexing, finding length using len() function, concatenation, repetition, membership and iteration operations.
+
+Lists are mutable. That means it is possible to modify or change the elements of a list.
+
+Aliasing a list represents giving a new name to the same list. Hence, if we change the aliased list, the changes will affect the original list and vice versa.
+
+Cloning a list can be done using slice operation. In cloning, if the cloned list is modified, the original list will not be modified as both will represent different copies of lists. The same effect can be seen if we copy the list using copy() method.
+
+The intersection() method of sets is useful to filter the common elements from two sets.
+
+DA list within another list is called nested list. Nested lists are useful to create matrices.
+
+List comprehensions represent creation of new lists from an iterable object (like a list, set, tuple, dictionary or range) that satisfies a given condition.
+
+Tuples are similar to lists with the difference that tuples are immutable, whereas lists are mutable. Since tuples are immutable, once we create a tuple, we cannot modify its elements.
+
+
+We create a tuple by writing elements separated by commas inside parentheses ().
+
+We can convert a list into a tuple using tuple() function.
+
+The malfunction is useful to evaluate whether the typed elements are a list or R le depending upon the format of brackets given while typing the elements.
+
+We want to delete, modify or insert elements of a tuple, since tuples are immutable, we have to create a new tuple and store the updated elements.
