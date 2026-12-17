@@ -1,0 +1,629 @@
+
+11. Aptitude & Communication
+Placement
+0/7
+
+[ ] Quantitative aptitude
+[ ] Logical reasoning
+[ ] Verbal ability
+[ ] Data interpretation
+[ ] Spoken English
+[ ] Technical explanation
+[ ] Behavioral interviews and STAR method
+
+
+
+ADHI — Quantitative Aptitude Practice: Questions and Solutions
+Topics: Percentages, algebra, surds, indices, ratios, proportion and variation
+Purpose: Placement preparation and GitHub revision notes
+
+Questions are lightly edited for readability. Options are retained where legible; the repeated bicycle question is retained as Q9. Approximate recurring percentages (e.g. 66.66%) are interpreted as their intended fractions where appropriate. A mismatch or damaged question is explicitly identified.
+Part 1 — Percentages
+Q1. Successive discounts
+A shopkeeper gives successive discounts of 20% and 30%. The second discount exceeds the first by ₹120. Find the difference between the original and final prices.
+
+Options: ₹1120, ₹1220, ₹1320, ₹1420.
+
+Answer: ₹1320.
+
+Solution: Let the original price be ₹x.
+- First discount = 0.20x; remaining price = 0.80x.
+- Second discount = 0.30 × 0.80x = 0.24x.
+- Difference = 0.24x − 0.20x = 120.
+- Therefore x = 120 / 0.04 = 3000.
+- Total discount = 0.20x + 0.24x = 0.44 × 3000 = ₹1320.
+Shortcut: Successive discount = a + b − ab/100 = 20 + 30 − 6 = 44%.
+Q2. Boys who did not qualify
+A class has 40% girls. Half the students qualified for a test, including 70% of the girls. Find the boys who did not qualify as a percentage of the entire class.
+
+Options: 28%, 30%, 48%, 38%.
+
+Answer: 38%.
+
+Solution: Assume 100 students. Girls = 40, boys = 60. Qualified girls = 70% of 40 = 28. Total qualified = 50, so qualified boys = 50 − 28 = 22. Unqualified boys = 60 − 22 = 38. As a percentage of the entire class, this is 38%.
+Q3. Original fraction
+A fraction's denominator increases by 10% and its numerator decreases by 15%. The resulting fraction is 25/22. Find the original fraction.
+
+Options: 125/17, 25/17, 5/17, 25/85.
+
+Answer: 25/17.
+
+Solution: Let the original fraction be n/d.
+
+(0.85n)/(1.10d) = 25/22
+
+n/d = (25/22) × (110/85) = (25/22) × (22/17) = 25/17.
+Q4. Uneducated males
+In a village, 45% of the people are male and 55% female. Overall literacy is 40%, and 60% of females are educated. What percentage of males are uneducated?
+
+Options: 66.67%, 33.33%, 80%, 84.44%.
+
+Answer: 84.44%.
+
+Solution: Assume 100 villagers. Educated females = 55 × 0.60 = 33. Educated males = 40 − 33 = 7. Uneducated males = 45 − 7 = 38. Percentage among males = (38/45) × 100 = 84.44%.
+
+Common mistake: Use 45, not 100, as the denominator.
+Q5. Finding A from a ratio
+Two values are in the ratio 4:7. Increase the numerator by 50% of A and decrease the denominator by 25% of A. The resulting ratio is 8:5. Find A.
+
+Options: 6, 8, 10, cannot be determined.
+
+Answer: Cannot be determined.
+
+Solution: Original values are 4k and 7k for an unknown scale k.
+
+(4k + A/2)/(7k − A/4) = 8/5
+
+20k + 2.5A = 56k − 2A
+
+4.5A = 36k, so A = 8k.
+
+Since k is unknown, A is not uniquely determined. If the actual values were 4 and 7, A would be 8, but only their ratio is given.
+Q6. Boys and girls in an examination
+2440 students took an exam. Pass rates are 37% for boys and 29% for girls. Overall pass rate is 32%. How many girls appeared?
+
+Options: 1860, 1525, 2040, 2080.
+
+Answer: 1525.
+
+Solution: Let girls = G and boys = 2440 − G.
+
+0.37(2440 − G) + 0.29G = 0.32 × 2440
+
+0.08G = 0.05 × 2440
+
+G = 1525.
+
+Shortcut (weighted average): Boys:girls = (32 − 29):(37 − 32) = 3:5. Girls = 5/8 × 2440.
+Q7. Family income and savings
+P, Q, R, S contribute 30%, 25%, 10% and 35% of family income in 2022. The family spends 30%. In 2023 their salaries change by +30%, +20%, −10% and −20%, respectively. What percentage of 2023 income should be spent to preserve the 2022 savings amount?
+
+Options: 35%, 29%, 34%, 32%.
+
+Answer: Approximately 34%.
+
+Solution: Assume 2022 income = 100. Savings = 70. The new income is 30 × 1.30 + 25 × 1.20 + 10 × 0.90 + 35 × 0.80 = 39 + 30 + 9 + 28 = 106.
+
+New spending = 106 − 70 = 36. Spending percentage = 36/106 × 100 = 33.96%.
+Q8. Successive price increases
+The bicycle price increases successively by 11.11%, 16.66% and 7.7%, becoming ₹9800. Find its original price.
+
+Options: ₹5940, ₹6480, ₹7020, ₹7560.
+
+Answer: Approximately ₹7020.
+
+Solution: Final price = original price × 1.1111 × 1.1666 × 1.077.
+
+Original price = 9800/(1.1111 × 1.1666 × 1.077) ≈ ₹7020 (nearest listed option).
+
+Shortcut: The percentages approximate 1/9, 1/6 and 1/13. Then the growth factor is (10/9)(7/6)(14/13), giving 9800 × (9/10)(6/7)(13/14) = ₹7020.
+Q9. Successive price increases (duplicate)
+The bicycle question in Q8 appears again with the same data and options.
+
+Answer: Approximately ₹7020. The calculation is identical to Q8.
+Q10. Election voting list
+Two candidates participate. 15% of voters do not vote; 3900 votes are invalid. The winner obtains 57% of valid votes and wins by 1120 votes. Find the number of registered voters.
+
+Options: 15000, 18000, 14000, 16000.
+
+Answer: 14000 voters.
+
+Solution: Loser's share = 43%. Margin = 14% of valid votes.
+
+Valid votes = 1120/0.14 = 8000.
+
+Votes cast = 8000 + 3900 = 11900.
+
+Registered voters = 11900/0.85 = 14000.
+Q11. Defective products from machines
+Machines P1, P2 and P3 produce 20%, 25% and 32% of total products, and their defective rates are 20%, 12% and 6.25%. Find the percentage of non-defective products.
+
+Options: 46%, 30%, 53%, 68%.
+
+Intended answer: 68% (incomplete data).
+
+Solution: Out of 100 total products, the non-defective output from each machine is:
+- P1: 20 × 0.80 = 16.
+- P2: 25 × 0.88 = 22.
+- P3: 32 × 0.9375 = 30.
+Sum = 68% of the stated total. However, production shares add to only 77%, not 100%. The remaining 23% has no stated defect rate. Thus 68% is the known non-defective contribution; the true total percentage cannot be uniquely determined. Among the three stated machines alone, it is 68/77 × 100 ≈ 88.31%.
+Q12. Cola and Thumps-Up
+A seminar has 110 attendees. Everyone chooses Cola or Thumps-Up and is interested in disco or quarantine. Cola-and-disco attendees are 66.66% of Cola-and-quarantine attendees. Thumps-Up attendees are twice the Cola-and-quarantine attendees. How many chose Thumps-Up?
+
+Options: 40, 36, 60, cannot be determined.
+
+Answer: 60.
+
+Solution: Let Cola-and-quarantine = 3k. Cola-and-disco = 2k (66.66% ≈ 2/3). Thumps-Up = 6k. Total = 11k = 110, so k = 10. Thumps-Up = 60.
+Q13. Restaurant survey
+76% of customers plan to return. Among returning customers, 36% rate the restaurant Good; among non-returning customers, 32% rate it Good. Find the approximate percentage of all customers rating it Good.
+
+Options: 27.4%, 35%, 51%, 30.7%.
+
+Answer: Approximately 35%.
+
+Solution: Returning customers contribute 0.76 × 36% = 27.36%. Non-returning customers contribute 0.24 × 32% = 7.68%. Total = 35.04%.
+Q14. NGO donations
+Shubham raises 66.6% of his target by receiving an average donation of ₹600 from a group. A second group has two-fifths as many people as the first. Find the average donation needed from the second group.
+
+Options: ₹600, ₹750, ₹1000, ₹1260.
+
+Answer: Approximately ₹750.
+
+Solution: Assume the first group has 5 people (or 5k people). The amount raised is 5 × 600 = ₹3000, approximately two-thirds of the target. Remaining amount = ₹1500. The second group has 2 people. Average = 1500/2 = ₹750.
+Q15. Aggregate marks
+Shamika scores 85% across five subjects. Each of two subjects has maximum marks 20% greater than each of the remaining three. Her aggregate in the three lower-maximum subjects is 82%. Find her aggregate in the two higher-maximum subjects.
+
+Options: 86.5%, 87.25%, 88.75%, 89.25%.
+
+Answer: 88.75%.
+
+Solution: Let the lower maximum be 100 for each subject, higher maximum = 120. Total maximum = 540. Total scored = 0.85 × 540 = 459. Marks in lower subjects = 0.82 × 300 = 246. Marks in higher subjects = 459 − 246 = 213. Required percentage = 213/240 × 100 = 88.75%.
+Q16. People leaving and entering a meeting
+Initially P people are in a room. Each half hour, half the current people leave and Q new people enter. This happens three times. Find the final headcount as a percentage of the initial headcount.
+
+Answer: (1/2 + 7Q/P) × 25% (fourth option).
+
+Solution:
+- After round 1: P/2 + Q.
+- After round 2: P/4 + Q/2 + Q = P/4 + 3Q/2.
+- After round 3: P/8 + 3Q/4 + Q = P/8 + 7Q/4.
+Percentage = 100(P/8 + 7Q/4)/P = 12.5 + 175Q/P percent = (1/2 + 7Q/P) × 25%.
+
+Assumes P > 0 and each round's departures are half the current headcount, not half the starting headcount.
+Q17. Fake coins
+A bag contains 500 coins worth ₹150, in denominations of 25 and 50 paise. Of the 25-paise coins, 10% are fake; of the 50-paise coins, 25% are fake. Find the percentage of total face value that is fake.
+
+Options: 15%, 20%, 30%, 40%.
+
+Answer: 15%.
+
+Solution: Let x and y represent the counts of 25- and 50-paise coins.
+
+x + y = 500; 25x + 50y = 15000 paise.
+
+Subtract 25(x+y) from the value equation: 25y = 2500, so y = 100 and x = 400.
+
+Fake value = (40 × ₹0.25) + (25 × ₹0.50) = ₹22.50. Percentage = 22.50/150 × 100 = 15%.
+Q18. Milk and oil expenditure
+Monthly expenditure on milk and oil is in the ratio 3:4. Milk price rises 10%; oil price falls 5%. Milk consumption and total expenditure remain unchanged. Find the percentage change in oil consumption.
+
+Options: 4 12/19%, 3%, 4%, 2 12/19%.
+
+Answer: Decrease of 2 12/19% (fourth option).
+
+Solution: Assume original expenditures are 3 and 4 units, total 7. Milk expenditure becomes 3.3, leaving 3.7 for oil. If original oil price is p, original quantity = 4/p and new quantity = 3.7/(0.95p).
+
+Quantity ratio = 3.7/3.8 = 37/38.
+
+Decrease = (1/38) × 100 = 50/19% = 2 12/19%.
+Q19. Town literacy
+Populations of P, Q and R are in ratio 8:7:5. Literacy rates in P and Q are 80% and 70%. R's illiteracy rate is the average of P's and Q's illiteracy rates. Find overall literacy.
+
+Options: 60%, 72.25%, 27.75%, none of these.
+
+Answer: None of these (75.25%).
+
+Solution: Illiteracy in P = 20%, Q = 30%, R = 25%. Hence R literacy = 75%.
+
+Weighted literacy = (8 × 80 + 7 × 70 + 5 × 75)/(8 + 7 + 5) = 1505/20 = 75.25%.
+Q20. College election
+A receives 20% of all votes cast. B gets 60 fewer than A, and C receives 40% of B's votes. There are three candidates and 292 invalid votes. Find total votes cast.
+
+Options: 400, 380, 420, 440.
+
+Answer: 400.
+
+Solution: Let total votes be V. A = 0.20V, B = 0.20V − 60, C = 0.08V − 24.
+
+A + B + C + 292 = V.
+
+0.48V − 84 + 292 = V, so 0.52V = 208 and V = 400.
+
+Check: A = 80, B = 20, C = 8; total = 108 + 292 = 400.
+Q21. Pass marks with negative marking
+Correct answers earn 2 marks and wrong answers lose 1. Ritam gets 25% of attempted questions wrong; Syed gets 50% wrong. Their scores exceed the pass mark by 40 and 5, respectively. They attempt 140 questions altogether. Find the pass mark.
+
+Options: 45, 40, 30, 35.
+
+Answer: 35 marks.
+
+Solution: Let Ritam attempt r and Syed s questions.
+
+Ritam's score = 2(0.75r) − 0.25r = 1.25r.
+
+Syed's score = 2(0.50s) − 0.50s = 0.50s.
+
+r + s = 140; 1.25r − 0.50s = 40 − 5 = 35.
+
+Substitute s = 140 − r: 1.75r = 105, so r = 60, s = 80.
+
+Pass mark = 1.25 × 60 − 40 = 35.
+Part 2 — Algebra, surds and indices
+Q22. Exponents and even-number series
+Copied expression: (0.008)-44=(5)2+4+6…+2x. Find x.
+
+Options: 9, 10, 11, 12.
+
+Answer: Not determinable from the damaged notation.
+
+Explanation: Superscripts, operators and their grouping are missing or unclear. The sum 2 + 4 + ... + 2x = x(x+1), but the left-hand expression and the meaning of the initial (5)2 must be confirmed. Please provide the original screenshot for an exact solution. No option is guessed.
+Q23. Simplifying a nested surd
+If x = √(14 + 6√5), find x + 1/x.
+
+Answer: 3√5(√5 + 1)/4 (fourth option).
+
+Solution: Notice (3 + √5)² = 9 + 5 + 6√5. Thus x = 3 + √5.
+
+1/x = (3 − √5)/(9 − 5) = (3 − √5)/4.
+
+x + 1/x = (15 + 3√5)/4 = 3√5(√5 + 1)/4.
+Q24. Sum of exponential fractions
+Find the value of:
+\[
+\frac{1}{1+m^{b-a}+m^{c-a}}+
+\frac{1}{1+m^{a-b}+m^{c-b}}+
+\frac{1}{1+m^{b-c}+m^{a-c}}
+\]
+Options: 1, 0, −1, mᵃ + mᵇ + mᶜ.
+
+Answer: 1.
+
+Solution: Multiply numerator and denominator of the first, second and third terms by mᵃ, mᵇ and mᶜ respectively. Each denominator becomes mᵃ + mᵇ + mᶜ. The resulting sum is the denominator divided by itself, equal to 1 wherever the original expression is defined.
+Q25. Surds and reciprocals
+If x = 8 − √32 and y = 2 + √2, find (x + 1/y)².
+
+Answer: 81x²/64 (fourth option).
+
+Solution: x = 8 − 4√2. Multiply:
+
+xy = (8 − 4√2)(2 + √2) = 16 − 8 = 8.
+
+Therefore 1/y = x/8.
+
+(x + 1/y)² = (9x/8)² = 81x²/64.
+Q26. Powers of x and its reciprocal
+If x⁴ + 1/x⁴ = 34, x > 1, find x³ + 1/x³.
+
+Options: √8, 8, 5√8, 8√8.
+
+Answer: 5√8.
+
+Solution: (x² + 1/x²)² = 34 + 2 = 36, hence x² + 1/x² = 6.
+
+(x + 1/x)² = 6 + 2 = 8. Since x > 1, x + 1/x = √8.
+
+Using (a+b)³ = a³+b³+3ab(a+b), and x(1/x) = 1:
+
+x³ + 1/x³ = (√8)³ − 3√8 = 5√8.
+Q27. Comparing radicals
+Find the highest number among the copied expressions 4√3, 3√4, 6√12 and 12√180.
+
+Answer: ∛4, if the preceding numbers are root indices (likely intended).
+
+Solution: Interpret these as fourth root of 3, cube root of 4, sixth root of 12, and twelfth root of 180. Raise each positive number to the 12th power:
+- Fourth root of 3 → 3³ = 27.
+- Cube root of 4 → 4⁴ = 256.
+- Sixth root of 12 → 12² = 144.
+- Twelfth root of 180 → 180.
+The largest is ∛4. If the numbers are multipliers rather than indices, 12√180 is largest instead. The final copied option also says “22√180,” so the original formatting should be checked.
+Q28. Integer factor pairs
+How many pairs (a,b) of positive integers satisfy ab = 4²⁰¹⁷, with a ≤ b (interpreting the copied “a∈b” as an ordering restriction)?
+
+Options: 2017, 2019, 2020, 2018.
+
+Answer: 2018, under the stated interpretation.
+
+Solution: 4²⁰¹⁷ = 2⁴⁰³⁴. Every divisor is 2ᵏ with k from 0 through 4034. For a ≤ b, k ≤ 2017. There are 2018 possible values of k.
+
+If a < b is intended, the answer is 2017; if ordered pairs are unrestricted, 4035. The original relation symbol needs confirmation.
+Q29. Rationalizing an exponent
+If x = 4096^(7 + 4√3), which expression equals 64?
+
+Options (interpreting flattened superscripts): x^(7/2)/x^(4/√3), x^7/x^(4/√3), x^(7/2)/x^(2√3), x^7/x^(2√3).
+
+Answer: x^(7/2)/x^(2√3) (third option).
+
+Solution: 4096 = 64². We need the combined exponent of x to be 1/[2(7+4√3)].
+
+Rationalize using (7+4√3)(7−4√3) = 49−48 = 1.
+
+Required exponent = (7−4√3)/2 = 7/2−2√3.
+
+Thus x^(7/2)/x^(2√3) = 4096^(1/2) = 64.
+Q30. Matching powers of primes
+Given (∛3)²⁶ × 25 × 125^m × 9^n = ∛243 × 5^(−n) × 3^(m−4), find m+n.
+
+Options: −6, −8, −10, −9.
+
+Answer: −4 under the standard integer-exponent interpretation (no listed option).
+
+Solution: Rewrite using bases 3 and 5:
+- Left side: 3^(26/3 + 2n) × 5^(2 + 3m).
+- Right side: 3^(5/3 + m − 4) × 5^(−n).
+Equating exponents (valid for integer/rational m and n by unique prime factorization):
+
+2n − m = −11; 3m + n = −2.
+
+From the first, m = 2n + 11. Substitution gives 7n = −35, so n = −5 and m = 1. Therefore m+n = −4.
+
+No option matches the equation shown in the supplied image. If arbitrary real exponents are allowed, one equation does not uniquely fix both variables.
+Q31. Logarithms
+If (0.777)^x = (77.7)^y = 1/10000, find 1/x − 1/y.
+
+Options: 1/2, −1/2, 1/4, −1/4.
+
+Answer: 1/2.
+
+Solution: Taking base-10 logarithms:
+
+x log(0.777) = −4, y log(77.7) = −4.
+
+1/x − 1/y = [log(77.7) − log(0.777)]/4
+
+= log(77.7/0.777)/4 = log(100)/4 = 2/4 = 1/2.
+Q32. Minimizing the sum of squared roots
+Find the minimum sum of squares of the roots of x² + (2+m)x − (m+1)/2 = 0.
+
+Options: −5/4, −3/2, 3/2, 5/4.
+
+Intended answer: −5/4 (allowing complex roots).
+
+Solution: If the roots are α and β, then α+β = −(m+2), αβ = −(m+1)/2.
+
+α²+β² = (α+β)² − 2αβ = (m+2)² + m+1 = m²+5m+5.
+
+Complete the square: (m+5/2)² − 5/4. Its algebraic minimum is −5/4 at m = −5/2.
+
+Caution: At that m the roots are non-real. If the question requires real roots, the discriminant m²+6m+6 must be nonnegative, so m ≤ −3−√3 or m ≥ −3+√3. The true minimum for real roots is 2−√3, attained at m = −3+√3, and none of the options is correct.
+Q33. Cubic equation
+If x³−6x²+3x−2=0, which could be a value of x?
+
+Options: 3^(2/3)+3^(1/3), the same +1, the same +2, the same −1.
+
+Answer: 3^(2/3) + 3^(1/3) + 2 (third option).
+
+Solution: Substitute x = t+2 to remove the squared term. Expansion gives t³−9t−12=0.
+
+Let u=∛9, v=∛3, so u³+v³=12 and uv=3.
+
+For t=u+v, t³=u³+v³+3uvt=12+9t. Thus t satisfies the reduced equation and x=∛9+∛3+2.
+Part 3 — Ratio, proportion and variation
+Q34. Percentage difference from a ratio
+Given (a+b−c):(b+c−a):(a+c−b) = 9:10:11, by what percentage is c greater than a?
+
+Options: 10%, 22.22%, 11.11%, none of these.
+
+Answer: None of these (5%).
+
+Solution: Set the expressions equal to 9k, 10k and 11k. Adding the first and third gives 2a=20k, hence a=10k. Adding the second and third gives 2c=21k, hence c=10.5k. Required percentage = (0.5k/10k) × 100 = 5%.
+Q35. Daily earnings
+Neeta and Geeta together earn in one day what Sita earns in six days. Sita and Neeta together earn what Geeta earns in two days. Find the ratio of the highest to lowest daily earnings.
+
+Options: 3:2, 11:7, 11:3, 7:3.
+
+Answer: 11:3.
+
+Solution: Let N, G, S be the daily earnings. N+G=6S; S+N=2G. Substitute N=2G−S into the first: 3G=7S. Let S=3k, G=7k, then N=11k. Highest:lowest = 11:3.
+Q36. Hens, goats and cows
+Hens:goats = 3:4 and goats:cows = 12:13. The average number of cows and hens is 176. How many goats are there?
+
+Options: 192, 164, 186, 224.
+
+Answer: 192.
+
+Solution: Equalize goats in the two ratios: hens:goats:cows = 9:12:13. Let the multiplier be k. (9k+13k)/2=176, so 11k=176 and k=16. Goats=12×16=192.
+Q37. Modified ratio
+A:B:C=4:6:9. A increases 20%, B increases 25%, and C decreases 50%. Find the new (A+B):C.
+
+Options: 38:49, 41:15, 21:11, 10:9.
+
+Answer: 41:15.
+
+Solution: New A=4.8, new B=7.5, new C=4.5 (in common ratio units). (A+B):C=12.3:4.5=123:45=41:15.
+Q38. Distribution of apples
+588 apples are divided among P, Q and R. P gets 49 more than Q, and Q gets 49 more than R. Find their ratio.
+
+Options: 5:4:3, 3:4:5, 5:3:4, cannot be determined.
+
+Answer: 5:4:3.
+
+Solution: Let Q=x. Then P=x+49, R=x−49. Their sum = 3x = 588, giving x=196. P=245, Q=196, R=147. Divide by 49 to obtain 5:4:3.
+Q39. Distributing chocolates
+Ramakanth gives 118 chocolates to Alok, Biplab and Charan. Alok:Biplab=6:5 and Biplab:Charan=4:3. Find Charan's chocolates.
+
+Options: 48, 40, 30, none of the above.
+
+Answer: 30.
+
+Solution: Make Biplab's common ratio term 20: Alok:Biplab:Charan = 24:20:15. Sum = 59. Multiplier = 118/59 = 2. Charan gets 15×2=30.
+Q40. Chocolate shares
+P,Q,R,S have chocolates in ratio 7:11:13:17. How many have less than 18.75% of the total?
+
+Options: 1, 2, 3, 4.
+
+Answer: 1.
+
+Solution: Total units = 48. 18.75% of 48 = 9. Only P's 7 units are less than 9.
+Q41. Largest change in fractions
+Which fraction changes the most when 7 is added to both numerator and denominator?
+
+Options: 5/6, 4/5, 3/7, 5/8.
+
+Answer: 3/7.
+
+Solution: For a fraction a/b, the absolute change for these proper fractions is (a+7)/(b+7) − a/b = 7(b−a)/[b(b+7)].
+Original	New	Increase
+5/6	12/13	7/78 ≈ 0.0897
+4/5	11/12	7/60 ≈ 0.1167
+3/7	10/14	28/98 ≈ 0.2857
+5/8	12/15	21/120 = 0.175
+3/7 has the largest change. It also has the largest relative percentage increase among these options.
+Q42. Direct and inverse variation
+P varies directly with Q and inversely with R. Initially P=112, Q=196, R=49. Find P when Q=63 and R=42.
+
+Options: 44, 64, 42, 38.
+
+Answer: 42.
+
+Solution: P=kQ/R. Initially k=112×49/196=28. New P=28×63/42=42.
+Q43. Joint variation with a cube
+d varies directly with e and directly with the cube of g. When e=3, g=2, d=36. Find d when e=4, g=3.
+
+Options: 162, 164, 166, 168.
+
+Answer: 162.
+
+Solution: d=keg³. Hence 36=k×3×8, so k=1.5. For the new values, d=1.5×4×27=162.
+Q44. Broken precious stone
+The value of a stone varies directly with the square root of its weight. It breaks into three pieces with weights in ratio 4:9:36. Its total value increases by ₹20,000. Find its original value.
+
+Options: ₹24000, ₹27000, ₹35000, ₹32000.
+
+Answer: ₹35000.
+
+Solution: Let weights be 4w, 9w, 36w. Original weight=49w. Since value is proportional to the square root of weight, original value=7k√w. Broken pieces' total value=(2+3+6)k√w=11k√w. Increase=4k√w=20000. Therefore k√w=5000; original value=7×5000=₹35000.
+Q45. Red and blue balls
+A red ball costs twice as much as a blue ball. When the quantities of red and blue balls are mistakenly interchanged on the bill, its amount increases by 50%. Find the actual ratio of red to blue balls.
+
+Options: 2:5, 2:3, 1:4, 1:6.
+
+Answer: 1:4.
+
+Solution: Let red count=r, blue count=b and blue unit price=1. Correct cost=2r+b. Mistaken cost=r+2b.
+
+r+2b=1.5(2r+b).
+
+0.5b=2r, so b=4r. Thus r:b=1:4.
+Q46. Printing earnings
+Sujata prints 18 pages per hour for 12 hours. Nikita prints 20 per hour for 8 hours, rests 2 hours, then prints 18 per hour for 2 hours. Proja prints 16 per hour for 15 hours. Their combined earnings are ₹4890. Find Sujata's share, assuming payment per page.
+
+Options: ₹1725, ₹1470, ₹1800, ₹1620.
+
+Answer: ₹1620.
+
+Solution: Pages printed: Sujata=216; Nikita=160+36=196; Proja=240. Total=652. Payment per page=4890/652=₹7.50. Sujata's share=216×7.50=₹1620.
+Q47. Ratio of pairwise sums
+(a+b):(b+c):(c+a)=4:6:5 and a+b+c=30. Determine which statements are true:
+
+(i) a>b; (ii) c−b=4; (iii) c−b=c−a.
+
+Options: Only (i), only (ii), (i), (ii) and (iii), neither (i) nor (ii).
+
+Answer: Only (ii).
+
+Solution: The sum of the three pairwise sums is 60. Therefore the common ratio factor is 60/15=4. Then a+b=16, b+c=24, c+a=20. Solving gives a=6, b=10, c=14.
+
+(i) 6>10 is false. (ii) 14−10=4 is true. (iii) 4=8 is false.
+Q48. Cylinder weight
+A cylinder's weight varies jointly with the square of its radius and its height. A cylinder weighing 15 kg has radius 2 m and height 3 m. Find the weight at radius 4 m and height 6 m.
+
+Options: 100 kg, 120 kg, 140 kg, 160 kg.
+
+Answer: 120 kg.
+
+Solution: W=kr²h. Doubling radius multiplies weight by 4, and doubling height multiplies weight by 2. New weight=15×4×2=120 kg.
+Q49. Electricity fixed charge
+An electricity bill equals a fixed charge plus a variable charge proportional to units consumed. The bill is ₹800 for 80 units. When consumption rises from 180 to 300 units, the bill increases by 56%. Find the fixed monthly charge.
+
+Options: ₹160, ₹200, ₹240, ₹320.
+
+Answer: ₹240.
+
+Solution: Let fixed charge=f and per-unit charge=v. f+80v=800. Also,
+
+f+300v=1.56(f+180v).
+
+Equivalently, 120v=0.56(f+180v)=0.56(800+100v).
+
+64v=448, so v=7. Fixed charge=800−80×7=₹240.
+Q50. Car speed and passengers
+A car moves at 30 km/h with only its driver. Its speed reduction is directly proportional to the number of additional passengers. With 5 passengers the speed falls by 10 km/h. What is the maximum number of passengers such that the car does not halt?
+
+Options: 8, 15, 10, none of these.
+
+Answer: None of these (14 passengers in the mathematical model).
+
+Solution: Speed reduction per passenger=10/5=2 km/h. Speed=30−2n. To keep it positive, n<15. The highest integer is 14. At 15 passengers the speed becomes zero.
+
+This is a mathematical model only, not advice about real vehicle seating capacity.
+Q51. Wallet coins
+The numbers of 10-, 25- and 50-paise coins are in ratio 200:121:71. Total money is ₹343. How many 25-paise coins are there?
+
+Options: 484, 363, 242, 605.
+
+Answer: 484.
+
+Solution: Let the counts be 200k, 121k and 71k. Total value in rupees=20k+30.25k+35.50k=85.75k. Hence k=343/85.75=4. The 25-paise count=121×4=484.
+Q52. Examination pass/fail ratio
+Passed:failed boys = 7:4. If 60 more boys had appeared and 20 fewer had passed, the ratio would become 4:3. Find the original number of boys.
+
+Options: 726, 902, 760, 836.
+
+Answer: 836.
+
+Solution: Initially passed=7k, failed=4k. In the hypothetical situation, passed=7k−20 and failed=4k+80 (60 extra students plus 20 fewer passes).
+
+(7k−20)/(4k+80)=4/3.
+
+21k−60=16k+320, so 5k=380 and k=76. Original total=11k=836.
+Q53. Moment of inertia
+A ball weighs 2500 g and has radius 200 cm. Its moment of inertia is 4 kg·m². Find the weight in kg of a ball of radius 5 m with the same moment of inertia, assuming moment of inertia varies jointly with its weight and squared radius.
+
+Options: 0.2, 0.4, 0.6, 0.8 kg.
+
+Answer: 0.4 kg.
+
+Solution: Convert units: original mass=2.5 kg, original radius=2 m. With constant moment of inertia, mr² is constant.
+
+2.5×2²=m₂×5².
+
+m₂=10/25=0.4 kg.
+Formula revision
+Concept	Formula or technique
+Percentage of a quantity	Part / Whole × 100
+Successive changes	Multiply individual factors (1 ± percentage/100)
+Successive discounts	a+b−ab/100 percent
+Weighted average	Sum(weight × value) / Sum(weights)
+Alligation	Lower-value : higher-value quantities = (higher−mean):(mean−lower)
+Ratio	Write terms using a common unknown multiplier
+Direct variation	y=kx
+Inverse variation	y=k/x
+Joint variation	y=kxz (or required powers)
+Even-number sum	2+4+...+2n = n(n+1)
+Quadratic roots	α+β=−b/a; αβ=c/a
+Square of sum	(a+b)²=a²+b²+2ab
+Cube of sum	(a+b)³=a³+b³+3ab(a+b)
+Exponents	a^p/a^q=a^(p−q)
+Logarithms	log(a/b)=log(a)−log(b)
+Revision checklist
+- [ ] Redo all percentage questions without looking at solutions.
+- [ ] Practise successive percentage changes and weighted averages.
+- [ ] Review surds, logarithms and exponent identities.
+- [ ] Practise forming equations from ratios and joint variation.
+- [ ] Confirm the original notation of Q22, Q27 and Q28.
+- [ ] Review the incomplete or inconsistent data in Q11, Q30 and Q32.
+- [ ] Record accuracy and time taken in the next timed practice.
+
+
+ 
