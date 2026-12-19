@@ -1,0 +1,33 @@
+Chapter 17: Files in Python
+
+Files
+
+Types of Files in Python
+
+Opening a File
+
+Closing a File.
+
+Working with Text Files Containing Strings
+
+Knowing Whether a File Exists or Not..
+
+Working with Binary Files
+
+The with Statement.
+
+Pickle in Python.
+
+The seek() and tell() Methods
+
+Random Accessing of Binary Files
+
+Random Accessing of Binary Files using mmap
+
+Zipping and Unzipping Files.
+
+Working with Directories.
+
+Running Other Programs from Python Program
+
+Points to Remember.
