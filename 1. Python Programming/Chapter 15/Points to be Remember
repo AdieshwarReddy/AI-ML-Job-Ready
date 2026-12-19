@@ -1,0 +1,41 @@
+Points to Remember
+
+An abstract method is a method whose action is redefined in the sui elawa as pe the requirement of the objects,
+
+Generally, an abstract method is written without any body. But it is possible to wri an abstract method with body also,
+
+A method with body is called concrete method.
+
+An abstract class is a class that contains some abstract methods. An alatinct class can also contain concrete methods.
+
+Abstract methods are written with a decorator @abstractmethod above them.
+
+It is not possible to create an object for instance) to an abstract class
+
+Every abstract class should derive from ABC class that is available in abe (abstract base class) module.
+
+All the abstract methods of the abstract class should be rewritten with body in the sub classes. That means the abstract methods should be overridden in the sub classes
+
+We can create objects (or instances) to sub classes.
+
+DHA-Aub class does not implement all the methods of the abstract super class, then that subclass should also be declared as abstract class and an object to that sub class cannot be created.
+
+An abstract class can perform various tasks through various implementations of its methods in the sub classes.
+
+An abstract class will become an interface when it contains only abstract methods and there are no concrete methods.
+
+tt is not possible to create objects for instances) to interfaces.
+
+All the methods of the interface should be implemented in its sub classes.
+
+The built-in function globals) str) converts the string 'str' into a classname and rehirns the classname.
+
+All the features for methods) of the interface should be described in a separate Be called APT documentation file
+
+objects. An abstract class is written when there are some common features shared by all the
+
+An interface is written when all the features are implemented differently for different objects
+
+When an interface is written, any third party vendor can provide sub classes.
+
+a Both the abstract classes and interfaces are examples for polymorphism.
