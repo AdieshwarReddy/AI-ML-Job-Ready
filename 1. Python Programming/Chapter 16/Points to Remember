@@ -1,0 +1,47 @@
+Points to Remember
+
+An exception is an error that can be handled by a programmer. If the programmer cannot handle it, then it will not be an exception, it will become an error.
+
+All exceptions occur only at runtime.
+
+The errors that occur at compilation time are not called exceptions. Also logical errors cannot come into exceptions category.
+
+When an exception occurs, the program terminates abruptly. Due to this, the important data in the files or databases may be lost or the program may be corrupted.
+
+All exceptions in Python are represented as classes.
+
+All exceptions are sub classes of 'BaseException' class.
+
+All errors (exceptions) are defined as sub classes of 'StandardError' class.
+
+
+All warnings are derived as sub classes from "Warning' class.
+
+
+All user-defined exceptions should be derived from Exception' class.
+
+All exceptions in a Python program should be handled to make it robust,
+
+Exception handling is done using try-except-finally-else blocks.
+
+a Try block contains the statements where there is a possibility for exceptions.
+
+Except block handles the exceptions that are raised in the try block.
+
+Finally block is always executed irrespective of whether there is an exception or not.
+
+When there is an exception in the try block. PVM jumps into relevant except block where the exception is handled.
+
+When there is no exception, then PVM does not execute except block, rather it will execute else block.
+
+To handle multiple exceptions, we can use multiple except blocks.
+
+To handle multiple exceptions, we can use single except block with all exception class names in a tuple.
+
+a The 'assert' statement is useful to ensure that a given condition is True, otherwise to raise AssertionError.
+
+a The exceptions which are already available in Python are called built-in exceptions. Similar to these exceptions, the programmer can also build his own exceptions, called user-defined exceptions.
+
+The raise' statement is useful to raise user-defined exceptions.
+
+The logging' module is useful to store exception or error messages into a log file. Logging is useful to debug the programs.
