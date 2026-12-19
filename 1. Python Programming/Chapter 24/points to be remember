@@ -1,0 +1,45 @@
+Chapter 24: Python's Database Connectivity
+
+DBMS
+
+Advantages of a DBMS over Files
+
+Types of Databases Used with Python
+
+Installation of MySQL Database Software
+
+Verifying MySQL in the Windows Operating System.
+
+Installing MySQLdb Module
+
+Verifying the MySQLdb Interface Installation
+
+Working with MySQL Database
+
+Using MySQL from Python
+
+Retrieving All Rows from a Table
+
+Inserting Rows into a Table.
+
+Deleting Rows from a Table
+
+Updating Rows in a Table
+
+Creating Database Tables through Python.
+
+Installation of Oracle 11g
+
+Verifying Oracle Installation in Windows Operating System
+
+Installing Oracle Database Driver
+
+Verifying the Driver Installation
+
+Working with Oracle Database
+
+Using Oracle Database from Python
+
+Stored Procedures
+
+Points to Remember
