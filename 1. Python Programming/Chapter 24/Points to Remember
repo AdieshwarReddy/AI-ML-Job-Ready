@@ -1,0 +1,23 @@
+Points to Remember
+
+A database management system (DBMS) represents software that stores and manages data.
+
+DBMS has several advantages over files for storing data.
+
+We can work with any database like MySQL of Oracle using Python programs. It means we can create tables and perform operations like insertion, deletion or updation on the tables using Python programs.
+
+To work with MySQL database from Python, we need two things: MySQL database software and the MySQL client interface software. These two should have been installed in our computer system.
+
+After installing the MySQL interface, we can see a new module by the name MySQLdb' in the Python library.
+
+To work with Oracle database from Python, we need two things: Oracle database software and the driver software. These two should have been installed in our computer system.
+
+After installing the Oracle driver, we can see a new module by the name 'cx_Oracle' in the Python library
+
+The connect() method is useful to connect to the database. We have to pass username and password along with server name (or IP Address) to this method.
+
+The connect() method returns connection object. When we call cursor() method with connection object, we get cursor object. This object is useful to execute any SQL command or query. For example, cursor.execute('sqlcommandstring) is the format for executing an SQL command.
+
+The fetchone() method retrieves only one row from the table. On the other hand, the fetchall() method retrieves all rows depending on the SQL command.
+
+The SQL commands are almost same for all databases like MySQL or Oracle.
