@@ -1,0 +1,25 @@
+Points to Remember
+
+A data warehouse is a central repository of integrated data from different sources.
+
+Data analysis or data analytics involves the data to be analyzed to answer the questions raised by the management of the organization.
+
+Data visualization is to communicate information clearly and efficiently using statistical graphs, plots and diagrams.
+
+Data science is a term used for techniques to extract information from the data warehouse, analyze them and present the necessary data to the business.
+
+Data frame is an object in the pandas module that is useful to represent data in the form of rows and columns.
+
+Data frames are generally created from csv (comma-separated values) files, Excel spreadsheet files, Python dictionaries, list of tuples or list of dictionaries.
+
+Once a data frame is created, we can retrieve data from the data frame and perform various operations on it
+
+The matplotlib.pyplot package is the module used in data visualization.
+
+The bart) function is useful to create bar graphs.
+
+The hist() function is useful to create histograms.
+
+The piel function is useful to create pie charts.
+
+The plot() function is useful to create line graphs.
