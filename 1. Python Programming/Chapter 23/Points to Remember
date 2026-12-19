@@ -1,0 +1,40 @@
+Points to Remember
+
+Interconnection of computers is called a network
+
+and hardware. The main advantage of a network is sharing the resources like data, files, sofwatc
+
+The computers which receive data from a network are called clients and the computers which provide services are called servers
+
+A protocol represents a set of rules to be followed by every computer on the network The two protocol models are TCP/IP and UDP. All other protocols are developed based on these two protocols.
+
+TCP/IP is a connection oriented protocol that transmits data reliably.
+
+UDP is a connection less protocol and may not transmit data reliably.
+
+An IP address is a unique identification number given to every computer on the network. It contains four integer numbers in the range of 0 to 255 and separated by a dot.
+
+A socket is a logical point of connection between a server and a client. Data is transmitted through sockets only.
+
+Every socket is identified with a unique number, called port number.
+
+Port number is a 2 byte number and ranges from 0 to 65535.
+
+A socket with the constant socket SOCK STREAM is created to work with TCP/IP protocol.
+
+A socket with the constant socket. SOCK DGRAMis created to transmit data on UDP protocol.
+
+The gethostbyname() function of socket module is useful to find the IP Address of any website.
+
+The urlparse() function of urllib.parse module is useful to retrieve different parts of the URL.
+
+The urlopen() function of urllib.request module is useful to retrieve the source code of a web page.
+
+The urlretrieve() function of urllib.request module is useful to copy an image file with another name into our computer system.
+
+
+The messages are transmitted between the server and client in the form of binary strings.
+
+The encode() method converts a normal string into binary string and decode() method converts a byte stream into a normal string.
+
+SMTP class of smtplib module and MIMEText class of email mime text module are provided in Python to send emails on Internet
